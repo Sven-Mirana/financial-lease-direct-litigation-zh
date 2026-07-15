@@ -1,0 +1,17 @@
+#!/bin/sh
+set -eu
+
+if [ "$#" -eq 0 ]; then
+  printf '%s\n' 'usage: query-financial-lease-public <question>' >&2
+  exit 2
+fi
+
+query="$*"
+case "$query" in
+  *"__all__"*|*"--source-id"*)
+    printf '%s\n' 'refusing non-public source request' >&2
+    exit 3
+    ;;
+esac
+
+exec env -u GBRAIN_SOURCE -u GBRAIN_SOURCE_ID gbrain query "$query" --no-expand --source-id financial-lease-public
