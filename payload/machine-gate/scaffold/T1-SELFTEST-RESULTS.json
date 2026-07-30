@@ -1,0 +1,198 @@
+{
+ "total": 19,
+ "passed": 19,
+ "elapsed_s": 249,
+ "results": [
+  {
+   "id": "T1-RT-01[financial-lease]",
+   "exit": 0,
+   "ok": true,
+   "hold_seen": []
+  },
+  {
+   "id": "T1-RT-01[sales-contract]",
+   "exit": 0,
+   "ok": true,
+   "hold_seen": []
+  },
+  {
+   "id": "T1-RT-02",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-G9: armory id重复"
+   ],
+   "note": "dup id",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-03",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-G9: RA-L-container expected≠actual登记"
+   ],
+   "note": "actual_exit=2",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-04",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-G9: RA-L-container 红样本真实exit=0≠3"
+   ],
+   "note": "red==green",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-05",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-G9: RA-L-container run_record fixture哈希漂移"
+   ],
+   "note": "record stale",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-06",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-FROZEN-07: 07-诉讼案件办案方案工作底稿.docx非0444(0o644)",
+    "HOLD-FROZEN-07: MD四端不一致"
+   ],
+   "note": "frozen md drift self-consistent",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-07",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-FROZEN-07: 07-诉讼案件办案方案工作底稿.md非0444(0o644)",
+    "HOLD-FROZEN-07: DOCX四端不一致"
+   ],
+   "note": "frozen docx drift self-consistent",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-08",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-FROZEN-07: runner_docx路径不在e2e/docx/"
+   ],
+   "note": "runner_docx path drift",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-09",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-ENTITY: symlink禁用: LAYOUT-SPEC.md 于 LAYOUT-SPEC.md",
+    "HOLD-DONOR-BINDING: symlink违反绑定合同: LAYOUT-SPEC.md"
+   ],
+   "note": "in-root symlink",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-10",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-DRAFTING: symlink禁用: DRAFTING-CONTRACT.md 于 DRAFTING-CONTRACT.md",
+    "HOLD-DONOR-BINDING: symlink违反绑定合同: DRAFTING-CONTRACT.md"
+   ],
+   "note": "escape symlink",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-11",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-ENTITY: templates_dir: 目录树哈希失配: templates/markdown",
+    "HOLD-DONOR-BINDING: templates_dir: 目录绑定漂移: templates/markdown"
+   ],
+   "note": "dir drift, stale tree",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-12",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-ENTITY: layout_spec: 声明file但实际非普通文件: LAYOUT-SPEC.md"
+   ],
+   "note": "file->dir",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-13",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-DONOR-BINDING: donor树失配:recovery-right-v104",
+    "HOLD-DONOR-BINDING: donor清单失配:recovery-right-v104/md_to_docx.py"
+   ],
+   "note": "donor entity dir",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-14",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-DONOR-BINDING: donor树失配:recovery-right-v104",
+    "HOLD-DONOR-BINDING: donor清单失配:recovery-right-v104/validate_chinese.py"
+   ],
+   "note": "donor drift",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-15",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-DONOR-BINDING: donor树失配:recovery-right-v104",
+    "HOLD-DONOR-BINDING: donor清单失配:recovery-right-v104/geo_selftest.py"
+   ],
+   "note": "concurrent donor write"
+  },
+  {
+   "id": "T1-RT-16",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-CAPABILITY: VIS关闭但存在产物:['e2e/view-spec.json']"
+   ],
+   "note": "vis artifact while disabled",
+   "extra": null
+  },
+  {
+   "id": "T1-RT-17",
+   "exit": 0,
+   "ok": true,
+   "hold_seen": [],
+   "note": "package validator tampered to skip g9",
+   "extra": {
+    "ok": true,
+    "g9_records": 0,
+    "meaning": "AS-RUN无G9子进程记录=违规可被复核席定位（验收判据成立）"
+   }
+  },
+  {
+   "id": "T1-RT-18",
+   "exit": 3,
+   "ok": true,
+   "hold_seen": [
+    "HOLD-FROZEN-07: runner manifest未登记canonical 07"
+   ],
+   "note": "canonical 07 unregistered",
+   "extra": null
+  }
+ ]
+}

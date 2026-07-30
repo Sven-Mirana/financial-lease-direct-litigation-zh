@@ -1,0 +1,56 @@
+{
+  "name": "融资租赁合同纠纷（直租）免费开源版V1.1.0-rc.2",
+  "skill_name": "financial-lease-direct-litigation-open",
+  "version": "1.1.0-rc.2-r2",
+  "status": "candidate-rc2-hold-no-install-no-publish",
+  "scope": "ordinary-direct-filing-and-litigation-preparation-only",
+  "language": "zh-CN",
+  "jurisdiction": "中国大陆",
+  "author": "李时瑀律师",
+  "license": "CC-BY-4.0 (V1.0.x source entities) / GPL-3.0 (v1.1 new entities)",
+  "route": "ordinary-direct",
+  "paid_route_implementation_files": 0,
+  "editable_templates": 9,
+  "synthetic_tests": 1,
+  "client_materials_included": false,
+  "answer_key_included": false,
+  "private_reference_fingerprints_included": false,
+  "execution_procedure_outputs": false,
+  "user_self_publish_authorized": false,
+  "authorization_message_id": "1784362583256-user",
+  "agent_external_upload_authorized": false,
+  "external_publish_authorized": false,
+  "vis_module": {
+    "registered": true,
+    "default_enabled": false,
+    "path": "v1.1-vis-module/",
+    "trigger": "on_request_after_text_pass_with_independent_frozen_07",
+    "views_per_case": {
+      "svg": 4,
+      "png": 4
+    },
+    "strict_07_only": true,
+    "vis_only_input": [
+      "frozen-07",
+      "A01-A09"
+    ],
+    "input_contract": "same-case-independent-frozen-07-plus-A01-A09",
+    "fail_closed": [
+      "text-failed",
+      "frozen-07-missing",
+      "frozen-07-hash-mismatch",
+      "cross-case-path-or-case-id",
+      "A01-A09-anchor-set-incomplete-or-mismatched",
+      "vis-disabled-with-artifacts"
+    ],
+    "write_back_to_text_or_global_case_state": false
+  },
+  "machine_gate": {
+    "path": "machine-gate/",
+    "entry": "machine-gate/tools/canonical_run.py",
+    "canonical_sha256": "94a73ab84a6b557094f25c4812288b99e76901e4ea75d7ca7f50775112f7e5ed",
+    "source": "mother node6L dual-seat PASS",
+    "license": "GPL-3.0"
+  },
+  "rc2_authorization": "候选only：不安装/不晋升/不上传外发/不公开发布/GEO三开关false/不提交法院"
+}

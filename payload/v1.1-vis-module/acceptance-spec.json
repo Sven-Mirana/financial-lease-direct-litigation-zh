@@ -1,0 +1,12 @@
+{
+ "schema": "gaotao.v11.acceptance-spec.v1",
+ "runs": [
+  {
+   "run_id": "financial-lease-direct-geo-case01",
+   "case_id": "CASE-01",
+   "md_src": "${HOME}/Desktop/实验/gaotao-T2-r1.2-production-2026-07-27/drafts/CASE-01-open",
+   "allowlist": "v1.1-vis-module/allowlists/necessary-english-CASE-01.json",
+   "bundle_spec": "v1.1-vis-module/allowlists/bundle-CASE-01.json"
+  }
+ ]
+}

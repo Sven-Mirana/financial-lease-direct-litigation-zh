@@ -1,0 +1,36 @@
+{
+ "schema": "gaotao.license-provenance.v1",
+ "new_work_license": "GPL-3.0",
+ "entities": [
+  {
+   "scope": "mother/",
+   "source": "formal-mother-codex（正式皋陶mother V1.0-rc.3内容35文件）",
+   "license": "原mother权利链保持不变（候选内零改动，仅只读复制）",
+   "modified": false
+  },
+  {
+   "scope": "scaffold/",
+   "source": "gaotao-adapter-T1-runtime-r1.3（本批新写）",
+   "license": "GPL-3.0",
+   "modified": false
+  },
+  {
+   "scope": "tools/",
+   "source": "T2-r1.2/T3-r1/T4-r1.1工具+本候选mother_gate.py（本批新写）",
+   "license": "GPL-3.0",
+   "modified": false
+  },
+  {
+   "scope": "scaffold/adapters/*/donors/",
+   "source": "donor摘录实体",
+   "license": "逐实体license_provenance见各adapter登记（CC-BY/订阅原权利链不变，不再许可）",
+   "modified": false
+  }
+ ],
+ "geo": {
+  "entities_and_selftests": "retained",
+  "activation": false,
+  "public_projection": false,
+  "release": false
+ }
+}

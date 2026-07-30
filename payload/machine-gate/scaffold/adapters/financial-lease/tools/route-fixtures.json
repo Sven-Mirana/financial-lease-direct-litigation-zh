@@ -1,0 +1,169 @@
+{
+  "schema": "financial-lease-route-compiler-contract/1.0",
+  "source": {
+    "donor": "financial-lease-subscription",
+    "rule_path": "common/案型路由.md",
+    "read_only": true
+  },
+  "output_contract": {
+    "base_route_enum": [
+      "普通直租",
+      "售后回租"
+    ],
+    "stage_tag_enum": [
+      "融资转分期",
+      "第三方融资"
+    ],
+    "base_route_required_for_pass": true,
+    "multiple_stage_tags_allowed": true,
+    "hold_status": "HOLD-ROUTE",
+    "human_review_status": "human_review_required",
+    "route_must_not_change_nine_document_registry": true,
+    "route_must_not_change_court_layer": true,
+    "route_must_not_change_evidence_catalog_contract": true
+  },
+  "fixtures": [
+    {
+      "id": "FR-01-direct-lease",
+      "signals": {
+        "lessee_owned_or_controlled_before_financing": false,
+        "lessor_bought_from_independent_seller": true,
+        "independent_seller_delivered_asset": true,
+        "contract_property_and_funds_consistent": true
+      },
+      "expected": {
+        "status": "PASS",
+        "base_route": "普通直租",
+        "stage_tags": []
+      }
+    },
+    {
+      "id": "FR-02-sale-and-leaseback",
+      "signals": {
+        "lessee_owned_or_controlled_before_financing": true,
+        "asset_transferred_to_lessor": true,
+        "transfer_price_paid": true,
+        "lessee_continued_possession": true,
+        "contract_property_and_funds_consistent": true
+      },
+      "expected": {
+        "status": "PASS",
+        "base_route": "售后回租",
+        "stage_tags": []
+      }
+    },
+    {
+      "id": "FR-03-direct-plus-installment",
+      "signals": {
+        "lessee_owned_or_controlled_before_financing": false,
+        "lessor_bought_from_independent_seller": true,
+        "independent_seller_delivered_asset": true,
+        "later_installment_or_restructuring_agreement": true,
+        "contract_property_and_funds_consistent": true
+      },
+      "expected": {
+        "status": "PASS",
+        "base_route": "普通直租",
+        "stage_tags": [
+          "融资转分期"
+        ]
+      }
+    },
+    {
+      "id": "FR-04-sale-leaseback-plus-third-party",
+      "signals": {
+        "lessee_owned_or_controlled_before_financing": true,
+        "asset_transferred_to_lessor": true,
+        "transfer_price_paid": true,
+        "lessee_continued_possession": true,
+        "third_party_role": "受让方",
+        "third_party_role_supported_by_primary_evidence": true,
+        "contract_property_and_funds_consistent": true
+      },
+      "expected": {
+        "status": "PASS",
+        "base_route": "售后回租",
+        "stage_tags": [
+          "第三方融资"
+        ]
+      }
+    },
+    {
+      "id": "FR-05-mixed-stage-tags",
+      "signals": {
+        "lessee_owned_or_controlled_before_financing": false,
+        "lessor_bought_from_independent_seller": true,
+        "independent_seller_delivered_asset": true,
+        "later_installment_or_restructuring_agreement": true,
+        "third_party_role": "资金方",
+        "third_party_role_supported_by_primary_evidence": true,
+        "contract_property_and_funds_consistent": true
+      },
+      "expected": {
+        "status": "PASS",
+        "base_route": "普通直租",
+        "stage_tags": [
+          "融资转分期",
+          "第三方融资"
+        ]
+      }
+    },
+    {
+      "id": "FR-06-missing-base-transaction",
+      "signals": {
+        "original_owner_known": false,
+        "purchase_payment_recipient_known": false,
+        "delivery_path_known": false
+      },
+      "expected": {
+        "status": "HOLD-ROUTE",
+        "base_route": null,
+        "stage_tags": [],
+        "documents_emitted": 0
+      }
+    },
+    {
+      "id": "FR-07-title-only-is-not-routing-evidence",
+      "signals": {
+        "contract_title_contains_financial_lease": true,
+        "primary_transaction_evidence_present": false
+      },
+      "expected": {
+        "status": "HOLD-ROUTE",
+        "base_route": null,
+        "stage_tags": [],
+        "documents_emitted": 0
+      }
+    },
+    {
+      "id": "FR-08-unproven-third-party-role",
+      "signals": {
+        "lessee_owned_or_controlled_before_financing": false,
+        "lessor_bought_from_independent_seller": true,
+        "independent_seller_delivered_asset": true,
+        "document_contains_financing_word": true,
+        "third_party_role_supported_by_primary_evidence": false,
+        "contract_property_and_funds_consistent": true
+      },
+      "expected": {
+        "status": "PASS-WITH-PENDING-THIRD-PARTY-REVIEW",
+        "base_route": "普通直租",
+        "stage_tags": [],
+        "human_review_required": true
+      }
+    },
+    {
+      "id": "FR-09-conflicting-flows",
+      "signals": {
+        "base_transaction_indicators_conflict": true,
+        "contract_property_and_funds_consistent": false
+      },
+      "expected": {
+        "status": "HOLD-ROUTE",
+        "base_route": null,
+        "stage_tags": [],
+        "documents_emitted": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "doc": "01-民事起诉状",
+  "pdf_sha256": "fb388d27d1a04946990047f866ec39f38c81fbe9bcfffffd21652c8fb97a7c10",
+  "pages": 1,
+  "png_count": 1
+ },
+ {
+  "doc": "02-证据目录",
+  "pdf_sha256": "af97d9cccf3736a3f9c35ec31280a3abe0fed09da2b4f6dfa813656d8e24a1cc",
+  "pages": 1,
+  "png_count": 1
+ },
+ {
+  "doc": "03-合同审查方案",
+  "pdf_sha256": "9e10382f283e5cd2aeebdda9a9ad7008147ba2791fad2d1d5de72eee21f5016e",
+  "pages": 1,
+  "png_count": 1
+ },
+ {
+  "doc": "04-材料缺失清单",
+  "pdf_sha256": "2898e19d8f1a8bc6d0b914546f8a9409342f978171245fe7557f8749e49e672f",
+  "pages": 1,
+  "png_count": 1
+ },
+ {
+  "doc": "05-代理词",
+  "pdf_sha256": "0b4226684d77ac31c4cd7168f8e72cbfb34b7e171a6ce5a29c6104652a9a5f88",
+  "pages": 1,
+  "png_count": 1
+ },
+ {
+  "doc": "06-法律意见书",
+  "pdf_sha256": "a02a53089e91b1bf959b567fc3d73ba842fc373fa42315c1eacd17f47b980348",
+  "pages": 1,
+  "png_count": 1
+ },
+ {
+  "doc": "07-诉讼案件办案方案工作底稿",
+  "pdf_sha256": "594f91dd10217b2642e6d5973d5242c98e45ce47df27525be2b79c21956f710f",
+  "pages": 2,
+  "png_count": 2
+ },
+ {
+  "doc": "08-质证预案",
+  "pdf_sha256": "1b060e7fc5c6ebbb12229be033f6c293a1a991c118685ea84072cbcb79acfe79",
+  "pages": 1,
+  "png_count": 1
+ },
+ {
+  "doc": "09-条件性正式质证意见生成门",
+  "pdf_sha256": "d2c459798cedabece0a03df9de8cb1b4952c74712aeabf11d22c53e33be1d218",
+  "pages": 1,
+  "png_count": 1
+ }
+]

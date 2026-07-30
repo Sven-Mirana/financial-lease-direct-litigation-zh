@@ -1,0 +1,17 @@
+{
+ "schema": "gaotao.mother.frozen-07-manifest.v1",
+ "case_id": "CASE-01",
+ "md_sha256": "6fa915809e4d266da602911f5abd5db30c19f488936c18be84bf98ff69eb7a23",
+ "docx_sha256": "d4b8ab1bc07bea350ef6946188f3434dfcf12c9c5a712475160d51e8690f9c40",
+ "text_inventory": {
+  "01-民事起诉状.md": "3793c5cef7a63c5ef8b2393454a26cbf4052e8da80b9a294f60850efd16d1cbd",
+  "02-证据目录.md": "e55c117d539217291cc167db7bce36b06c7837f5998a29daf2847e4fa4b15ae9",
+  "03-合同审查方案.md": "cffbb6a67366be6359b4c6455aab95d31afaf15ec57282ae9fd819f78f66deef",
+  "04-材料缺失清单.md": "4cbca1ea59757b14eda56908fe9bac24f7bc2e343a311bf892fb264378e17980",
+  "05-代理词.md": "8cf322b5339e0b4fcbe5e599947fe35a53b3b315d9f09085446596dde830a7a4",
+  "06-法律意见书.md": "1225ddd18d6fad41197c73106cdc9a5b21d96387a72fe07f30952a87ee978dfe",
+  "07-诉讼案件办案方案工作底稿.md": "6fa915809e4d266da602911f5abd5db30c19f488936c18be84bf98ff69eb7a23",
+  "08-质证预案.md": "599d7d6a7a33ccf8bb5bc50996831e8ee944da5a233349ad599254457d3c6d58",
+  "09-条件性正式质证意见生成门.md": "3b08a826cb94a1ddf560096d46cc7a01120291d99ed7b77e89110c8bd0b1acbf"
+ }
+}

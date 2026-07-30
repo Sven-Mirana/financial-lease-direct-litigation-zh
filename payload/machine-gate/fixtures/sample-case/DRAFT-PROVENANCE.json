@@ -1,0 +1,163 @@
+{
+ "schema": "gaotao.t2.draft-provenance.v2",
+ "case_id": "CASE-01",
+ "variant": "SAMPLE",
+ "input_bundle_sha256": "SAMPLE",
+ "drafting_contract_sha256": "2c86910319fd03c5a0340e4de8c9b61514448ab8434df82a5b6de813b88ceeb1",
+ "nine_document_registry_sha256": "347b6cfa9b877e7768e8406d4a3e0aa5ccb72de619a0a19001c6eed306664cbc",
+ "documents": [
+  {
+   "document_id": "01",
+   "md_relpath": "01-民事起诉状.md",
+   "md_sha256": "ee969a03570a005cfe426adf0c188df1cd8c77c796de07adacd8e63a14b5c522",
+   "source_refs": [
+    {
+     "input_relpath": "SAMPLE-SSOT.json",
+     "input_file_sha256": "0db163d19fc5ab8c7d5a19f33625d68dea38eeb15ea2d2ac32c4889e4c216f3b",
+     "locator": "合成样例底册全文",
+     "purpose": "自测数据来源"
+    }
+   ],
+   "unresolved_items": [
+    "合成自测：全部法条引用未注入待人工终签"
+   ]
+  },
+  {
+   "document_id": "02",
+   "md_relpath": "02-证据目录.md",
+   "md_sha256": "4cd5ab03b0b9bdb002b36bf8f982ab61a059ff074b5f7f23fe1a343f303ad54d",
+   "source_refs": [
+    {
+     "input_relpath": "SAMPLE-SSOT.json",
+     "input_file_sha256": "0db163d19fc5ab8c7d5a19f33625d68dea38eeb15ea2d2ac32c4889e4c216f3b",
+     "locator": "合成样例底册全文",
+     "purpose": "自测数据来源"
+    }
+   ],
+   "unresolved_items": [
+    "合成自测：全部法条引用未注入待人工终签"
+   ]
+  },
+  {
+   "document_id": "03",
+   "md_relpath": "03-合同审查方案.md",
+   "md_sha256": "4d15b90d4e43a7ea0c6ffc42e3972ea78df825c3def00af1ba27bf53f247cb7d",
+   "source_refs": [
+    {
+     "input_relpath": "SAMPLE-SSOT.json",
+     "input_file_sha256": "0db163d19fc5ab8c7d5a19f33625d68dea38eeb15ea2d2ac32c4889e4c216f3b",
+     "locator": "合成样例底册全文",
+     "purpose": "自测数据来源"
+    }
+   ],
+   "unresolved_items": [
+    "合成自测：全部法条引用未注入待人工终签"
+   ]
+  },
+  {
+   "document_id": "04",
+   "md_relpath": "04-材料缺失清单.md",
+   "md_sha256": "6d3eeb554b6da2255b11bc030b1ed95b83cfc5690ee6d186010967de5e0b19bf",
+   "source_refs": [
+    {
+     "input_relpath": "SAMPLE-SSOT.json",
+     "input_file_sha256": "0db163d19fc5ab8c7d5a19f33625d68dea38eeb15ea2d2ac32c4889e4c216f3b",
+     "locator": "合成样例底册全文",
+     "purpose": "自测数据来源"
+    }
+   ],
+   "unresolved_items": [
+    "合成自测：全部法条引用未注入待人工终签"
+   ]
+  },
+  {
+   "document_id": "05",
+   "md_relpath": "05-代理词.md",
+   "md_sha256": "e1f5fe42a6f10fa830e997bf5dc00c74b2c203e0186403c1ffaaabca6b6cb1f7",
+   "source_refs": [
+    {
+     "input_relpath": "SAMPLE-SSOT.json",
+     "input_file_sha256": "0db163d19fc5ab8c7d5a19f33625d68dea38eeb15ea2d2ac32c4889e4c216f3b",
+     "locator": "合成样例底册全文",
+     "purpose": "自测数据来源"
+    }
+   ],
+   "unresolved_items": [
+    "合成自测：全部法条引用未注入待人工终签"
+   ]
+  },
+  {
+   "document_id": "06",
+   "md_relpath": "06-法律意见书.md",
+   "md_sha256": "725acefe2f12781b2e38ab3b97dbe6373bd75a6a3fd3588f6466f337d6fb29df",
+   "source_refs": [
+    {
+     "input_relpath": "SAMPLE-SSOT.json",
+     "input_file_sha256": "0db163d19fc5ab8c7d5a19f33625d68dea38eeb15ea2d2ac32c4889e4c216f3b",
+     "locator": "合成样例底册全文",
+     "purpose": "自测数据来源"
+    }
+   ],
+   "unresolved_items": [
+    "合成自测：全部法条引用未注入待人工终签"
+   ]
+  },
+  {
+   "document_id": "07",
+   "md_relpath": "07-诉讼案件办案方案工作底稿.md",
+   "md_sha256": "c1e7b75d241eeb5a89d003a9c792fcd8e6bf26bf17d9b74b5c097a88bd94db4a",
+   "source_refs": [
+    {
+     "input_relpath": "SAMPLE-SSOT.json",
+     "input_file_sha256": "0db163d19fc5ab8c7d5a19f33625d68dea38eeb15ea2d2ac32c4889e4c216f3b",
+     "locator": "合成样例底册全文",
+     "purpose": "自测数据来源"
+    }
+   ],
+   "unresolved_items": [
+    "合成自测：全部法条引用未注入待人工终签"
+   ]
+  },
+  {
+   "document_id": "08",
+   "md_relpath": "08-质证预案.md",
+   "md_sha256": "412a22a5dd568705daeccbc64e5317cad4f3721ef301eba4e41ffd8a849eb9d5",
+   "source_refs": [
+    {
+     "input_relpath": "SAMPLE-SSOT.json",
+     "input_file_sha256": "0db163d19fc5ab8c7d5a19f33625d68dea38eeb15ea2d2ac32c4889e4c216f3b",
+     "locator": "合成样例底册全文",
+     "purpose": "自测数据来源"
+    }
+   ],
+   "unresolved_items": [
+    "合成自测：全部法条引用未注入待人工终签"
+   ]
+  },
+  {
+   "document_id": "09",
+   "md_relpath": "09-条件性正式质证意见生成门.md",
+   "md_sha256": "0ae961bc8a8bf1af5115ec378f4dca94f80eef9cf661b4aeb174bbd660719af3",
+   "source_refs": [
+    {
+     "input_relpath": "SAMPLE-SSOT.json",
+     "input_file_sha256": "0db163d19fc5ab8c7d5a19f33625d68dea38eeb15ea2d2ac32c4889e4c216f3b",
+     "locator": "合成样例底册全文",
+     "purpose": "自测数据来源"
+    }
+   ],
+   "unresolved_items": [
+    "合成自测：全部法条引用未注入待人工终签"
+   ]
+  }
+ ],
+ "key_amounts": [
+  "100,000.00"
+ ],
+ "key_parties": [
+  "样例出租公司"
+ ],
+ "court_docs_amount_docs": [
+  "01"
+ ]
+}

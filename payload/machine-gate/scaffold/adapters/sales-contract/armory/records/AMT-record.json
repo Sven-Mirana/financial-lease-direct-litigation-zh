@@ -1,0 +1,9 @@
+{
+ "validator": {
+  "sha256": "647dbda3b6cd1d0554c267e1fe7dc7a518177ff508ee7486c2d230c6b10f6893"
+ },
+ "red_fixture_tree": "883ab4dbff79752c500ad3a5120696d6e1c7d83fd5909f55b1331add32887965",
+ "green_fixture_tree": "ef8315a8bd4ccaa5b44d13662e97d1c7a8a9a8f6e834c8dbf2aa379a4fc88b69",
+ "red_exit": 3,
+ "green_exit": 0
+}

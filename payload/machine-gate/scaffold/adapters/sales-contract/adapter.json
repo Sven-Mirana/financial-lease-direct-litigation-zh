@@ -1,0 +1,447 @@
+{
+ "adapter_id": "sales-contract-adapter",
+ "case_type": "买卖合同纠纷",
+ "version": "1.0.0",
+ "license": {
+  "spdx": "GPL-3.0",
+  "license_file": {
+   "path": "LICENSE",
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+   "entity_type": "file",
+   "algorithm": "sha256-file/v1"
+  },
+  "fulltext_verified": true
+ },
+ "nine_docs_registry": [
+  {
+   "no": "01",
+   "name": "民事起诉状",
+   "layer": "court",
+   "audience": "法院"
+  },
+  {
+   "no": "02",
+   "name": "证据目录",
+   "layer": "court",
+   "audience": "法院"
+  },
+  {
+   "no": "03",
+   "name": "合同审查方案",
+   "layer": "internal",
+   "audience": "内部办案"
+  },
+  {
+   "no": "04",
+   "name": "材料缺失清单",
+   "layer": "internal",
+   "audience": "内部办案"
+  },
+  {
+   "no": "05",
+   "name": "代理词",
+   "layer": "court",
+   "audience": "法院"
+  },
+  {
+   "no": "06",
+   "name": "法律意见书",
+   "layer": "court",
+   "audience": "法院"
+  },
+  {
+   "no": "07",
+   "name": "诉讼案件办案方案工作底稿",
+   "layer": "internal",
+   "audience": "内部办案"
+  },
+  {
+   "no": "08",
+   "name": "质证预案",
+   "layer": "internal",
+   "audience": "内部办案"
+  },
+  {
+   "no": "09",
+   "name": "条件性正式质证意见生成门",
+   "layer": "internal",
+   "audience": "内部办案",
+   "conditional_gate": true,
+   "default_closed": true
+  }
+ ],
+ "court_layer": [
+  "01",
+  "02",
+  "05",
+  "06"
+ ],
+ "entities": {
+  "templates_dir": {
+   "path": "templates/markdown",
+   "sha256": "b00dea6bf973ca723eba287fbe568567b02753e10f553bdfa432fc9f8dff5131",
+   "entity_type": "directory",
+   "algorithm": "sha256-tree/relpath-NUL-sha256-NUL-size-LF/sorted-posix/v1"
+  },
+  "converter": {
+   "path": "tools/md_to_docx.py",
+   "sha256": "bfda3c862b37e826924bada6c7e5556ddfc3833045bd104af69f9045ac85b7f5",
+   "entity_type": "file",
+   "algorithm": "sha256-file/v1"
+  },
+  "layout_spec": {
+   "path": "LAYOUT-SPEC.md",
+   "sha256": "deebea5fd0dbb030d75297f72bb009d3e76f97af6fb54ab290602906a073b8e7",
+   "entity_type": "file",
+   "algorithm": "sha256-file/v1"
+  },
+  "validators": {
+   "layout": {
+    "path": "tools/validate_layout.py",
+    "sha256": "60a33643233fe31f059c5803ff2d7b1ae037a264de32955881af5ccc7746f5d5",
+    "selftest_cases": 12,
+    "wired_into_package_validator": true
+   },
+   "chinese": {
+    "path": "tools/validate_chinese.py",
+    "sha256": "8a87c40ad697358851dabd9d87764fa005e5d2a681743e681bd65191fe33c975",
+    "selftest_cases": 2,
+    "wired_into_package_validator": true
+   },
+   "desensitize": {
+    "path": "tools/desensitize_check.py",
+    "sha256": "cc278498fed37534dbd487a459fd09d475b0a0f9565d228a870e2971c4f35d14",
+    "selftest_cases": 2,
+    "wired_into_package_validator": true
+   },
+   "package": {
+    "path": "tools/validate_package.py",
+    "sha256": "ad9553e827fdb6cdacd8b5b8bbaae13cf41c1e682d15c360af00c8bb19995968",
+    "selftest_cases": 18,
+    "wired_into_package_validator": true
+   }
+  }
+ },
+ "drafting_contract": {
+  "path": "DRAFTING-CONTRACT.md",
+  "sha256": "a330834759ed69c55a11085760410c45cfcec12dd724545f0481e80dfee96a10",
+  "entity_type": "file",
+  "algorithm": "sha256-file/v1"
+ },
+ "runner": {
+  "tool": {
+   "path": "tools/run_produce.py",
+   "sha256": "8bf8acea8a68b140051a7069b272e3304f81c33331f278d2eb6911fc4e4ee91b",
+   "entity_type": "file",
+   "algorithm": "sha256-file/v1"
+  },
+  "clean_input": {
+   "path": "example/盲稿md",
+   "sha256": "b00dea6bf973ca723eba287fbe568567b02753e10f553bdfa432fc9f8dff5131",
+   "entity_type": "directory",
+   "algorithm": "sha256-tree/relpath-NUL-sha256-NUL-size-LF/sorted-posix/v1"
+  },
+  "outputs": {
+   "docx_count": 9,
+   "pdf_count": 9,
+   "full_page_preview": true,
+   "hashes_manifest": {
+    "path": "e2e/HASHES-MANIFEST.json",
+    "sha256": "51ee03d36cb91c58664043547787fd130b971d1209d99649cacd03f42fcb0a8c",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   },
+   "page_manifest": {
+    "path": "e2e/PAGE-MANIFEST.json",
+    "sha256": "9f4e344076a0bbce808fe68e89eec9e30fa23afd74a1db4d5f0c8c4c597b68f5",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   }
+  },
+  "as_run": {
+   "record": {
+    "path": "e2e/AS-RUN.json",
+    "sha256": "67eeed9a3593d3b87194c454e0b8b0910c0742450b2b5dfa7332dd074459c0f9",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   },
+   "exit_code": 0
+  },
+  "text_gate_before_freeze": true
+ },
+ "frozen_07": {
+  "dir": "e2e/frozen-07",
+  "manifest": {
+   "path": "e2e/frozen-07/SHA256-MANIFEST.txt",
+   "sha256": "1fb611ed6c9feda363add94ea576c15930ac7ea4db631ccf2d9000daa053fd15",
+   "entity_type": "file",
+   "algorithm": "sha256-file/v1"
+  },
+  "files": [
+   {
+    "kind": "md",
+    "name": "07-诉讼案件办案方案工作底稿.md",
+    "sha256": "22a6c49a05322014d9c52cbabebce135dfa2920c4fd23c0abd0a35512f1880cb"
+   },
+   {
+    "kind": "docx",
+    "name": "07-诉讼案件办案方案工作底稿.docx",
+    "sha256": "57dab400f6a2f68435528ac4e15283f2a3a5717915b8eecd285742afc094e853"
+   }
+  ],
+  "readonly_mode": "0444",
+  "independent_dir": true,
+  "source_binding": {
+   "runner_md": {
+    "path": "example/盲稿md/07-诉讼案件办案方案工作底稿.md",
+    "sha256": "22a6c49a05322014d9c52cbabebce135dfa2920c4fd23c0abd0a35512f1880cb",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   },
+   "runner_docx": {
+    "path": "e2e/docx/07-诉讼案件办案方案工作底稿.docx",
+    "sha256": "57dab400f6a2f68435528ac4e15283f2a3a5717915b8eecd285742afc094e853",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   },
+   "frozen_md": {
+    "path": "e2e/frozen-07/07-诉讼案件办案方案工作底稿.md",
+    "sha256": "22a6c49a05322014d9c52cbabebce135dfa2920c4fd23c0abd0a35512f1880cb",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   },
+   "frozen_docx": {
+    "path": "e2e/frozen-07/07-诉讼案件办案方案工作底稿.docx",
+    "sha256": "57dab400f6a2f68435528ac4e15283f2a3a5717915b8eecd285742afc094e853",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   }
+  }
+ },
+ "capabilities": {
+  "vis": {
+   "enabled": false,
+   "mode": "per-case-frozen-07-only",
+   "negative_gates": {
+    "no_frozen_07_fails": true,
+    "tampered_manifest_fails": true,
+    "cross_case_input_fails": true,
+    "text_byte_immutability_verified": true,
+    "disabled_artifacts_absent_verified": true
+   }
+  },
+  "geo_projection": {
+   "entities_bundled": true,
+   "publication_authorized": false,
+   "selftest": {
+    "path": "tools/geo_selftest.py",
+    "sha256": "163b854ec6be2d6bf4c76bc4ef830615c4174213e62438e64ea188491c041c6f",
+    "selftest_cases": 2,
+    "wired_into_package_validator": true
+   }
+  }
+ },
+ "donors": [
+  {
+   "name": "recovery-right-v104",
+   "source_path_note": "追偿权V1.0.4 tools（自有著作权，GPL-3再许可）",
+   "vendored_subset": "donors/recovery-right-v104",
+   "manifest": {
+    "path": "donors/recovery-right-v104/MANIFEST.txt",
+    "sha256": "6fb27dc1bbc8c8644cf80ba194b36ad7c6d78ed363611c7e860a9aa4daf47d73",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   },
+   "tree_sha256": "954a84fafb24690a7e45ddbaf4d2556ca6c40fbc31ebcc8b3e5c5868ed0813ee",
+   "tree_algo": "relpath+NUL+sha256+NUL+size+LF/sorted-posix/v1",
+   "file_count": 8,
+   "entities": [
+    {
+     "entity": "desensitize_check.py",
+     "path": "donors/recovery-right-v104/desensitize_check.py",
+     "sha256": "cc278498fed37534dbd487a459fd09d475b0a0f9565d228a870e2971c4f35d14",
+     "decision": "adopt",
+     "reason": "T1最小实例采用（迁移表D4/D1决定）",
+     "license_provenance": {
+      "source_license": "GPL-3.0",
+      "rights_basis": "自有著作权（本批新写工具）",
+      "attribution": "李时瑀律师"
+     }
+    },
+    {
+     "entity": "geo_selftest.py",
+     "path": "donors/recovery-right-v104/geo_selftest.py",
+     "sha256": "163b854ec6be2d6bf4c76bc4ef830615c4174213e62438e64ea188491c041c6f",
+     "decision": "adopt",
+     "reason": "T1最小实例采用（迁移表D4/D1决定）",
+     "license_provenance": {
+      "source_license": "GPL-3.0",
+      "rights_basis": "自有著作权（本批新写工具）",
+      "attribution": "李时瑀律师"
+     }
+    },
+    {
+     "entity": "md_to_docx.py",
+     "path": "donors/recovery-right-v104/md_to_docx.py",
+     "sha256": "bfda3c862b37e826924bada6c7e5556ddfc3833045bd104af69f9045ac85b7f5",
+     "decision": "adopt",
+     "reason": "T1最小实例采用（迁移表D4/D1决定）",
+     "license_provenance": {
+      "source_license": "GPL-3.0",
+      "rights_basis": "自有著作权（本批新写工具）",
+      "attribution": "李时瑀律师"
+     }
+    },
+    {
+     "entity": "validate_chinese.py",
+     "path": "donors/recovery-right-v104/validate_chinese.py",
+     "sha256": "15e99a02556ae57a0fcddbb205fdfa5fdc7b78dcf43410c50c1373a92aec525b",
+     "decision": "adopt",
+     "reason": "T1最小实例采用（迁移表D4/D1决定）",
+     "license_provenance": {
+      "source_license": "GPL-3.0",
+      "rights_basis": "自有著作权（本批新写工具）",
+      "attribution": "李时瑀律师"
+     }
+    },
+    {
+     "entity": "validate_layout.py",
+     "path": "donors/recovery-right-v104/validate_layout.py",
+     "sha256": "60a33643233fe31f059c5803ff2d7b1ae037a264de32955881af5ccc7746f5d5",
+     "decision": "adopt",
+     "reason": "T1最小实例采用（迁移表D4/D1决定）",
+     "license_provenance": {
+      "source_license": "GPL-3.0",
+      "rights_basis": "自有著作权（本批新写工具）",
+      "attribution": "李时瑀律师"
+     }
+    },
+    {
+     "entity": "desensitize_sigs.json",
+     "path": "donors/recovery-right-v104/desensitize_sigs.json",
+     "sha256": "a97b1d6e88b9e0bf2e91bd417fb710fb029a155c73fdc43c6771492b6632603d",
+     "decision": "adopt",
+     "reason": "节点5来源补齐（原始sigs/query-set，Codex钉死哈希）",
+     "license_provenance": {
+      "source_license": "GPL-3.0",
+      "rights_basis": "自有著作权（追偿权V1.0.4原实体）",
+      "attribution": "李时瑀律师"
+     }
+    },
+    {
+     "entity": "query-set-original.json",
+     "path": "donors/recovery-right-v104/query-set-original.json",
+     "sha256": "7e19da6ff3873c9488ffd405c16df868cfe652af55f35de37b439534da4b0ef3",
+     "decision": "adopt",
+     "reason": "节点5来源补齐（原始sigs/query-set，Codex钉死哈希）",
+     "license_provenance": {
+      "source_license": "GPL-3.0",
+      "rights_basis": "自有著作权（追偿权V1.0.4原实体）",
+      "attribution": "李时瑀律师"
+     }
+    }
+   ]
+  }
+ ],
+ "regression_armory": [
+  {
+   "id": "RA-L-container",
+   "source_message": "1785165071735-codex",
+   "layer": "layout",
+   "red_fixture": {
+    "path": "armory/fixtures/RA-L-red",
+    "sha256": "93592dbb102d94069a38a396d19e9b31f3c7fa210268133644c78af414d133a0",
+    "entity_type": "directory",
+    "algorithm": "sha256-tree/relpath-NUL-sha256-NUL-size-LF/sorted-posix/v1"
+   },
+   "green_fixture": {
+    "path": "armory/fixtures/RA-L-green",
+    "sha256": "9ce9708d96249a661726a68cfe3ed5b2c027324c21b07869da4e4c08682261ee",
+    "entity_type": "directory",
+    "algorithm": "sha256-tree/relpath-NUL-sha256-NUL-size-LF/sorted-posix/v1"
+   },
+   "validator": {
+    "path": "tools/validate_layout.py",
+    "sha256": "60a33643233fe31f059c5803ff2d7b1ae037a264de32955881af5ccc7746f5d5",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   },
+   "run_record": {
+    "path": "armory/records/RA-L-container.run.json",
+    "sha256": "6eda51f4991c6e3ebe772d6cc7aaf29c660245095a16308dc96016da807000a5",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   },
+   "expected_exit": 3,
+   "actual_exit": 3,
+   "wired_into_package_validator": true,
+   "first_closed_version": "1.0.0"
+  },
+  {
+   "id": "DS-desensitize-bundled",
+   "source_message": "1785242066914-codex",
+   "layer": "desensitize",
+   "red_fixture": {
+    "path": "armory/fixtures/DS-red",
+    "sha256": "51d8cc22de3b4a294279f71f6af2d8180bddd339fff05273e3aec437f82c84cb",
+    "entity_type": "directory",
+    "algorithm": "sha256-tree/relpath-NUL-sha256-NUL-size-LF/sorted-posix/v1"
+   },
+   "green_fixture": {
+    "path": "armory/fixtures/DS-green",
+    "sha256": "5c87769db0e69f151c28eb4a122ae8df9ad25f998a282598218e647c6c008a73",
+    "entity_type": "directory",
+    "algorithm": "sha256-tree/relpath-NUL-sha256-NUL-size-LF/sorted-posix/v1"
+   },
+   "validator": {
+    "path": "tools/g9_desensitize_probe.py",
+    "sha256": "494fdcac9d31817a87a6fd67a240189815ccbda5b5ace45f35e01e32741ee7d2",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   },
+   "run_record": {
+    "path": "armory/records/DS-record.json",
+    "sha256": "82931cdb73046415186362f896994b632be5e33fd50d533f33dee6814215a9ca",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   },
+   "expected_exit": 3,
+   "actual_exit": 3,
+   "wired_into_package_validator": true,
+   "first_closed_version": "1.0.0-r4-node6J"
+  },
+  {
+   "id": "AMT-claim-vs-contract-total",
+   "source_message": "1785246653217-codex",
+   "layer": "layout",
+   "red_fixture": {
+    "path": "armory/fixtures/AMT-red",
+    "sha256": "883ab4dbff79752c500ad3a5120696d6e1c7d83fd5909f55b1331add32887965",
+    "entity_type": "directory",
+    "algorithm": "sha256-tree/relpath-NUL-sha256-NUL-size-LF/sorted-posix/v1"
+   },
+   "green_fixture": {
+    "path": "armory/fixtures/AMT-green",
+    "sha256": "ef8315a8bd4ccaa5b44d13662e97d1c7a8a9a8f6e834c8dbf2aa379a4fc88b69",
+    "entity_type": "directory",
+    "algorithm": "sha256-tree/relpath-NUL-sha256-NUL-size-LF/sorted-posix/v1"
+   },
+   "validator": {
+    "path": "tools/amount_consistency_check.py",
+    "sha256": "647dbda3b6cd1d0554c267e1fe7dc7a518177ff508ee7486c2d230c6b10f6893",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   },
+   "run_record": {
+    "path": "armory/records/AMT-record.json",
+    "sha256": "f83971026a4a20f572f76213f4a16561fcab0bb0589e2327147dcfdba750fd64",
+    "entity_type": "file",
+    "algorithm": "sha256-file/v1"
+   },
+   "expected_exit": 3,
+   "actual_exit": 3,
+   "wired_into_package_validator": true,
+   "first_closed_version": "1.0.0-r4-node6K"
+  }
+ ]
+}

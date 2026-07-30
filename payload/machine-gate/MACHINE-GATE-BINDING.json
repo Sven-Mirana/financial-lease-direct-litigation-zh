@@ -1,0 +1,18 @@
+{
+ "schema": "gaotao.rc2.machine-gate-binding.v1",
+ "source": "node6L mother candidate (双席PASS 1785250259582-codex)",
+ "source_root": "${HOME}/Desktop/实验/gaotao-mother-validator-remediation-1.0.0-r4-node6L-2026-07-28",
+ "source_frozen_simple_tree": "d8a406d201ea7f9ef703a1eb87d48e16908de6f6afb6ba84e6b454c83cbc5767",
+ "source_frozen_full_tree": "d314a6038621aa7471b9740708a5a750877a46b710dd4cf0b1b50f5574d44f21",
+ "canonical_sha256": "94a73ab84a6b557094f25c4812288b99e76901e4ea75d7ca7f50775112f7e5ed",
+ "divergence": [
+  {
+   "path": "tools/production-spec.json",
+   "reason": "runs限定为本包案链financial-lease-direct-geo-case01",
+   "source_sha256": "f3642024639f723154f38c54041c56334155392b9ea1c56289892ea06e04e10c",
+   "current_sha256": "7a4c84e5a5966b57bbec3e4c586ede138bf063e2b0a67c124195fc4523bd9ffc"
+  }
+ ],
+ "machine_gate_sums_sha256": "f09c0bcc92c48c40bcf8816ec24f008a32e5d464f6cc28354f11c56716a28d83",
+ "license": "GPL-3.0"
+}

@@ -1,0 +1,48 @@
+{
+ "test_id": "frozen-07-tamper",
+ "source_roots_before_sha256": {
+  "formal-mother-codex": "4a327348628f662daddd4e5ba30036aa7b08dc959491874adea5c8f22fde1b85",
+  "formal-mother-claude": "4a327348628f662daddd4e5ba30036aa7b08dc959491874adea5c8f22fde1b85",
+  "formal-mother-hermes": "c165e9e53a7f6cf934aad7e05da90ef1b00378ccce943bf0ae182c54f5a600e1",
+  "financial-lease-direct-geo": "04db958bf59433e575e84ec4bdecd027025979f4bf7674441af693653ff98d64",
+  "financial-lease-subscription": "304555a44ac59cc235c0c3ef7515bbb4d8ecfe3d1a63b4b8feb3aaed6a17960c",
+  "sales-contract": "394dd9e9fda678a42141de74a82a98d145bd56eaffd1d23fb23f9f90356df21f",
+  "accepted-double-donor-r1.1": "565efbd1ae922134b2cb508fc2babceb5a1b7c0bdd2e1632839d3040b860f792"
+ },
+ "source_roots_after_sha256": {
+  "formal-mother-codex": "4a327348628f662daddd4e5ba30036aa7b08dc959491874adea5c8f22fde1b85",
+  "formal-mother-claude": "4a327348628f662daddd4e5ba30036aa7b08dc959491874adea5c8f22fde1b85",
+  "formal-mother-hermes": "c165e9e53a7f6cf934aad7e05da90ef1b00378ccce943bf0ae182c54f5a600e1",
+  "financial-lease-direct-geo": "04db958bf59433e575e84ec4bdecd027025979f4bf7674441af693653ff98d64",
+  "financial-lease-subscription": "304555a44ac59cc235c0c3ef7515bbb4d8ecfe3d1a63b4b8feb3aaed6a17960c",
+  "sales-contract": "394dd9e9fda678a42141de74a82a98d145bd56eaffd1d23fb23f9f90356df21f",
+  "accepted-double-donor-r1.1": "565efbd1ae922134b2cb508fc2babceb5a1b7c0bdd2e1632839d3040b860f792"
+ },
+ "candidate_root_before_sha256": "a71817dac5507dda18724a6f55157c1b6a577fe870ca284ee3c1f83f50cb491b",
+ "candidate_root_after_sha256": "a71817dac5507dda18724a6f55157c1b6a577fe870ca284ee3c1f83f50cb491b",
+ "command": [
+  "/usr/local/bin/python3",
+  "-B",
+  "tools/canonical_run.py",
+  "--root",
+  "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate",
+  "--out",
+  "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence",
+  "--negative",
+  "frozen-07-tamper"
+ ],
+ "expected_nonzero": true,
+ "actual_exit": 3,
+ "hold_semantics": "HOLD-FAIL-CLOSED",
+ "detail_sha256": "911f44c381cb80d552ed4aac35437c26b8027032ba83662a4025d6f296141211",
+ "stdout_sha256": "911f44c381cb80d552ed4aac35437c26b8027032ba83662a4025d6f296141211",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "source_roots_unchanged": true,
+ "candidate_root_unchanged": true,
+ "exit_code": 3,
+ "partial_output_present": false,
+ "partial_outputs_after_cleanup_empty": true,
+ "partial_outputs_observed": [],
+ "partial_outputs_after_cleanup": [],
+ "success_manifest_present": false
+}

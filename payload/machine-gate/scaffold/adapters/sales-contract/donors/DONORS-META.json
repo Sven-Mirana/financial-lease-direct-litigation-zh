@@ -1,0 +1,14 @@
+[
+ {
+  "name": "recovery-right-v104",
+  "tree_sha256": "954a84fafb24690a7e45ddbaf4d2556ca6c40fbc31ebcc8b3e5c5868ed0813ee",
+  "file_count": 8,
+  "source_path_note": "追偿权V1.0.4 tools（自有著作权，GPL-3再许可）",
+  "license_provenance": {
+   "source_license": "GPL-3.0",
+   "rights_basis": "自有著作权（本批新写工具）",
+   "attribution": "李时瑀律师"
+  },
+  "completed_entities_note": "r4补齐：desensitize_sigs.json（原始a97b1d6e）+query-set-original.json（原始7e19da6f）"
+ }
+]

@@ -1,0 +1,989 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "gaotao-baseline-adapter/1.5",
+ "title": "皋陶案由子Skill baseline adapter声明（v1.5，声明层-机器层对齐：哈希分型/四端绑定/许可溯源/canonical 07）",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "adapter_id",
+  "case_type",
+  "version",
+  "license",
+  "nine_docs_registry",
+  "court_layer",
+  "entities",
+  "drafting_contract",
+  "runner",
+  "frozen_07",
+  "capabilities",
+  "donors",
+  "regression_armory"
+ ],
+ "properties": {
+  "adapter_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "case_type": {
+   "type": "string",
+   "minLength": 1
+  },
+  "version": {
+   "type": "string",
+   "pattern": "^\\d+\\.\\d+\\.\\d+$"
+  },
+  "license": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "spdx",
+    "license_file",
+    "fulltext_verified"
+   ],
+   "properties": {
+    "spdx": {
+     "const": "GPL-3.0"
+    },
+    "license_file": {
+     "$ref": "#/$defs/hashedPath"
+    },
+    "fulltext_verified": {
+     "const": true,
+     "description": "总验须校验LICENSE实体含GPL-3.0全文头并匹配哈希"
+    }
+   }
+  },
+  "nine_docs_registry": {
+   "type": "array",
+   "minItems": 9,
+   "maxItems": 9,
+   "prefixItems": [
+    {
+     "$ref": "#/$defs/docEntry",
+     "properties": {
+      "no": {
+       "const": "01"
+      },
+      "name": {
+       "const": "民事起诉状"
+      },
+      "layer": {
+       "const": "court"
+      },
+      "audience": {
+       "const": "法院"
+      }
+     }
+    },
+    {
+     "$ref": "#/$defs/docEntry",
+     "properties": {
+      "no": {
+       "const": "02"
+      },
+      "name": {
+       "const": "证据目录"
+      },
+      "layer": {
+       "const": "court"
+      },
+      "audience": {
+       "const": "法院"
+      }
+     }
+    },
+    {
+     "$ref": "#/$defs/docEntry",
+     "properties": {
+      "no": {
+       "const": "03"
+      },
+      "name": {
+       "const": "合同审查方案"
+      },
+      "layer": {
+       "const": "internal"
+      },
+      "audience": {
+       "const": "内部办案"
+      }
+     }
+    },
+    {
+     "$ref": "#/$defs/docEntry",
+     "properties": {
+      "no": {
+       "const": "04"
+      },
+      "name": {
+       "const": "材料缺失清单"
+      },
+      "layer": {
+       "const": "internal"
+      },
+      "audience": {
+       "const": "内部办案"
+      }
+     }
+    },
+    {
+     "$ref": "#/$defs/docEntry",
+     "properties": {
+      "no": {
+       "const": "05"
+      },
+      "name": {
+       "const": "代理词"
+      },
+      "layer": {
+       "const": "court"
+      },
+      "audience": {
+       "const": "法院"
+      }
+     }
+    },
+    {
+     "$ref": "#/$defs/docEntry",
+     "properties": {
+      "no": {
+       "const": "06"
+      },
+      "name": {
+       "const": "法律意见书"
+      },
+      "layer": {
+       "const": "court"
+      },
+      "audience": {
+       "const": "法院"
+      }
+     }
+    },
+    {
+     "$ref": "#/$defs/docEntry",
+     "properties": {
+      "no": {
+       "const": "07"
+      },
+      "name": {
+       "const": "诉讼案件办案方案工作底稿"
+      },
+      "layer": {
+       "const": "internal"
+      },
+      "audience": {
+       "const": "内部办案"
+      }
+     }
+    },
+    {
+     "$ref": "#/$defs/docEntry",
+     "properties": {
+      "no": {
+       "const": "08"
+      },
+      "name": {
+       "const": "质证预案"
+      },
+      "layer": {
+       "const": "internal"
+      },
+      "audience": {
+       "const": "内部办案"
+      }
+     }
+    },
+    {
+     "$ref": "#/$defs/docEntry",
+     "properties": {
+      "no": {
+       "const": "09"
+      },
+      "name": {
+       "const": "条件性正式质证意见生成门"
+      },
+      "layer": {
+       "const": "internal"
+      },
+      "audience": {
+       "const": "内部办案"
+      },
+      "conditional_gate": {
+       "const": true
+      },
+      "default_closed": {
+       "const": true
+      }
+     },
+     "required": [
+      "conditional_gate",
+      "default_closed"
+     ]
+    }
+   ],
+   "items": false
+  },
+  "court_layer": {
+   "const": [
+    "01",
+    "02",
+    "05",
+    "06"
+   ]
+  },
+  "entities": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "templates_dir",
+    "converter",
+    "validators",
+    "layout_spec"
+   ],
+   "properties": {
+    "templates_dir": {
+     "$ref": "#/$defs/hashedPath"
+    },
+    "converter": {
+     "$ref": "#/$defs/hashedPath"
+    },
+    "layout_spec": {
+     "$ref": "#/$defs/hashedPath"
+    },
+    "validators": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "layout",
+      "chinese",
+      "desensitize",
+      "package"
+     ],
+     "properties": {
+      "layout": {
+       "$ref": "#/$defs/selftestTool"
+      },
+      "chinese": {
+       "$ref": "#/$defs/selftestTool"
+      },
+      "desensitize": {
+       "$ref": "#/$defs/selftestTool"
+      },
+      "package": {
+       "$ref": "#/$defs/selftestTool"
+      }
+     }
+    }
+   }
+  },
+  "drafting_contract": {
+   "$ref": "#/$defs/hashedPath"
+  },
+  "runner": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "tool",
+    "clean_input",
+    "outputs",
+    "as_run",
+    "text_gate_before_freeze"
+   ],
+   "properties": {
+    "tool": {
+     "$ref": "#/$defs/hashedPath"
+    },
+    "clean_input": {
+     "$ref": "#/$defs/hashedPath"
+    },
+    "outputs": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "docx_count",
+      "pdf_count",
+      "full_page_preview",
+      "hashes_manifest",
+      "page_manifest"
+     ],
+     "properties": {
+      "docx_count": {
+       "const": 9
+      },
+      "pdf_count": {
+       "const": 9
+      },
+      "full_page_preview": {
+       "const": true
+      },
+      "hashes_manifest": {
+       "$ref": "#/$defs/hashedPath"
+      },
+      "page_manifest": {
+       "$ref": "#/$defs/hashedPath",
+       "description": "PAGE-MANIFEST：逐件PDF页数与PNG页数一致登记"
+      }
+     }
+    },
+    "as_run": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "record",
+      "exit_code"
+     ],
+     "properties": {
+      "record": {
+       "$ref": "#/$defs/hashedPath"
+      },
+      "exit_code": {
+       "const": 0
+      }
+     }
+    },
+    "text_gate_before_freeze": {
+     "const": true,
+     "description": "TEXT任一门失败禁止冻结07与VIS"
+    }
+   }
+  },
+  "frozen_07": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "dir",
+    "manifest",
+    "files",
+    "readonly_mode",
+    "independent_dir",
+    "source_binding"
+   ],
+   "properties": {
+    "dir": {
+     "$ref": "#/$defs/relPath"
+    },
+    "manifest": {
+     "$ref": "#/$defs/hashedPath"
+    },
+    "files": {
+     "type": "array",
+     "minItems": 2,
+     "maxItems": 2,
+     "uniqueItems": true,
+     "prefixItems": [
+      {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "kind",
+        "name",
+        "sha256"
+       ],
+       "properties": {
+        "kind": {
+         "const": "md"
+        },
+        "name": {
+         "type": "string",
+         "pattern": "^(?!.*[/\\\\])(?=.*07)(?=.*诉讼案件办案方案工作底稿).+\\.md$"
+        },
+        "sha256": {
+         "$ref": "#/$defs/sha"
+        }
+       }
+      },
+      {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "kind",
+        "name",
+        "sha256"
+       ],
+       "properties": {
+        "kind": {
+         "const": "docx"
+        },
+        "name": {
+         "type": "string",
+         "pattern": "^(?!.*[/\\\\])(?=.*07)(?=.*诉讼案件办案方案工作底稿).+\\.docx$"
+        },
+        "sha256": {
+         "$ref": "#/$defs/sha"
+        }
+       }
+      }
+     ],
+     "items": false
+    },
+    "readonly_mode": {
+     "const": "0444"
+    },
+    "independent_dir": {
+     "const": true,
+     "description": "候选原位chmod不算独立冻结"
+    },
+    "source_binding": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "runner_md",
+      "runner_docx",
+      "frozen_md",
+      "frozen_docx"
+     ],
+     "properties": {
+      "runner_md": {
+       "$ref": "#/$defs/hashedPath"
+      },
+      "runner_docx": {
+       "$ref": "#/$defs/hashedPath"
+      },
+      "frozen_md": {
+       "$ref": "#/$defs/hashedPath"
+      },
+      "frozen_docx": {
+       "$ref": "#/$defs/hashedPath"
+      }
+     },
+     "description": "四端实体描述符；md/docx两对等值由总验现场重算比对，不接受布尔自报"
+    }
+   }
+  },
+  "capabilities": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "vis",
+    "geo_projection"
+   ],
+   "properties": {
+    "vis": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "enabled",
+      "mode"
+     ],
+     "properties": {
+      "enabled": {
+       "type": "boolean"
+      },
+      "mode": {
+       "const": "per-case-frozen-07-only"
+      },
+      "generator": {
+       "$ref": "#/$defs/hashedPath"
+      },
+      "anchors": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "count",
+        "ids"
+       ],
+       "properties": {
+        "count": {
+         "const": 9
+        },
+        "ids": {
+         "const": [
+          "A01",
+          "A02",
+          "A03",
+          "A04",
+          "A05",
+          "A06",
+          "A07",
+          "A08",
+          "A09"
+         ]
+        }
+       }
+      },
+      "view_anchor_map": {
+       "const": {
+        "01-主体关系图": [
+         "A01",
+         "A02"
+        ],
+        "02-关键事件时间线": [
+         "A03",
+         "A05"
+        ],
+        "03-要件证据矩阵": [
+         "A06"
+        ],
+        "04-阶段计划与风险": [
+         "A08",
+         "A09"
+        ]
+       }
+      },
+      "negative_gates": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "no_frozen_07_fails",
+        "tampered_manifest_fails",
+        "cross_case_input_fails",
+        "text_byte_immutability_verified",
+        "disabled_artifacts_absent_verified"
+       ],
+       "properties": {
+        "no_frozen_07_fails": {
+         "const": true
+        },
+        "tampered_manifest_fails": {
+         "const": true
+        },
+        "cross_case_input_fails": {
+         "const": true
+        },
+        "text_byte_immutability_verified": {
+         "const": true,
+         "description": "VIS生成前后九DOCX/PDF/TEXT清单逐字节不变"
+        },
+        "disabled_artifacts_absent_verified": {
+         "const": true
+        }
+       }
+      }
+     },
+     "allOf": [
+      {
+       "if": {
+        "properties": {
+         "enabled": {
+          "const": true
+         }
+        }
+       },
+       "then": {
+        "required": [
+         "generator",
+         "anchors",
+         "view_anchor_map",
+         "negative_gates"
+        ]
+       }
+      },
+      {
+       "if": {
+        "properties": {
+         "enabled": {
+          "const": false
+         }
+        }
+       },
+       "then": {
+        "required": [
+         "negative_gates"
+        ],
+        "properties": {
+         "negative_gates": {
+          "required": [
+           "disabled_artifacts_absent_verified"
+          ]
+         },
+         "generator": false,
+         "anchors": false,
+         "view_anchor_map": false
+        }
+       }
+      }
+     ]
+    },
+    "geo_projection": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "entities_bundled",
+      "publication_authorized",
+      "selftest"
+     ],
+     "properties": {
+      "entities_bundled": {
+       "const": true
+      },
+      "publication_authorized": {
+       "type": "boolean",
+       "default": false
+      },
+      "selftest": {
+       "$ref": "#/$defs/selftestTool"
+      },
+      "authorization_evidence": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "receipt",
+        "decision",
+        "message_id"
+       ],
+       "properties": {
+        "receipt": {
+         "$ref": "#/$defs/hashedPath"
+        },
+        "decision": {
+         "const": "root-approved"
+        },
+        "message_id": {
+         "type": "string",
+         "minLength": 1
+        }
+       }
+      }
+     },
+     "allOf": [
+      {
+       "if": {
+        "properties": {
+         "publication_authorized": {
+          "const": true
+         }
+        },
+        "required": [
+         "publication_authorized"
+        ]
+       },
+       "then": {
+        "required": [
+         "authorization_evidence"
+        ]
+       }
+      },
+      {
+       "if": {
+        "properties": {
+         "publication_authorized": {
+          "const": false
+         }
+        },
+        "required": [
+         "publication_authorized"
+        ]
+       },
+       "then": {
+        "properties": {
+         "authorization_evidence": false
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  "donors": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "name",
+     "source_path_note",
+     "vendored_subset",
+     "manifest",
+     "tree_sha256",
+     "tree_algo",
+     "file_count",
+     "entities"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "source_path_note": {
+      "type": "string",
+      "description": "原始位置仅作备注；复核以vendored副本为准"
+     },
+     "vendored_subset": {
+      "$ref": "#/$defs/relPath"
+     },
+     "manifest": {
+      "$ref": "#/$defs/hashedPath"
+     },
+     "tree_sha256": {
+      "$ref": "#/$defs/sha"
+     },
+     "tree_algo": {
+      "const": "relpath+NUL+sha256+NUL+size+LF/sorted-posix/v1"
+     },
+     "file_count": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "entities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "entity",
+        "path",
+        "sha256",
+        "decision",
+        "reason",
+        "license_provenance"
+       ],
+       "properties": {
+        "entity": {
+         "type": "string"
+        },
+        "path": {
+         "$ref": "#/$defs/relPath"
+        },
+        "sha256": {
+         "$ref": "#/$defs/sha"
+        },
+        "decision": {
+         "enum": [
+          "adopt",
+          "replace",
+          "reject"
+         ]
+        },
+        "reason": {
+         "type": "string",
+         "minLength": 1
+        },
+        "license_provenance": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "source_license",
+          "rights_basis",
+          "attribution"
+         ],
+         "properties": {
+          "source_license": {
+           "type": "string",
+           "minLength": 1,
+           "description": "来源许可（如proprietary-local/CC-BY-4.0/self-authored）"
+          },
+          "rights_basis": {
+           "type": "string",
+           "minLength": 1,
+           "description": "改编/再许可依据（权利人授权/自有著作权/许可条款允许）"
+          },
+          "attribution": {
+           "type": "string",
+           "minLength": 1
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "regression_armory": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "source_message",
+     "layer",
+     "red_fixture",
+     "green_fixture",
+     "validator",
+     "run_record",
+     "expected_exit",
+     "actual_exit",
+     "wired_into_package_validator",
+     "first_closed_version"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "source_message": {
+      "type": "string",
+      "minLength": 1
+     },
+     "layer": {
+      "enum": [
+       "zip",
+       "desensitize",
+       "layout",
+       "chinese",
+       "frozen-vis-binding",
+       "package"
+      ]
+     },
+     "validator": {
+      "$ref": "#/$defs/hashedPath"
+     },
+     "expected_exit": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "actual_exit": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "wired_into_package_validator": {
+      "const": true
+     },
+     "first_closed_version": {
+      "type": "string"
+     },
+     "red_fixture": {
+      "$ref": "#/$defs/hashedPath"
+     },
+     "green_fixture": {
+      "$ref": "#/$defs/hashedPath"
+     },
+     "run_record": {
+      "$ref": "#/$defs/hashedPath",
+      "description": "实际重放记录（退出码+时间+fixture哈希）"
+     }
+    }
+   },
+   "minItems": 1
+  }
+ },
+ "$defs": {
+  "sha": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "relPath": {
+   "type": "string",
+   "pattern": "^(?!.*\\\\)(?!.*:)(?!/)(?!.*//)(?!\\.{1,2}(/|$))(?!.*/\\.{1,2}(/|$)).*[^/]$",
+   "description": "严格POSIX相对路径：禁\\\\、:、绝对路径、空段、.与..段；路径根约束由总验执行"
+  },
+  "hashedPath": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "path",
+    "sha256",
+    "entity_type",
+    "algorithm"
+   ],
+   "properties": {
+    "path": {
+     "$ref": "#/$defs/relPath"
+    },
+    "sha256": {
+     "$ref": "#/$defs/sha"
+    },
+    "entity_type": {
+     "enum": [
+      "file",
+      "directory"
+     ]
+    },
+    "algorithm": {
+     "enum": [
+      "sha256-file/v1",
+      "sha256-tree/relpath-NUL-sha256-NUL-size-LF/sorted-posix/v1"
+     ]
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "entity_type": {
+        "const": "file"
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "algorithm": {
+        "const": "sha256-file/v1"
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "entity_type": {
+        "const": "directory"
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "algorithm": {
+        "const": "sha256-tree/relpath-NUL-sha256-NUL-size-LF/sorted-posix/v1"
+       }
+      }
+     }
+    }
+   ]
+  },
+  "selftestTool": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "path",
+    "sha256",
+    "selftest_cases",
+    "wired_into_package_validator"
+   ],
+   "properties": {
+    "path": {
+     "$ref": "#/$defs/relPath"
+    },
+    "sha256": {
+     "$ref": "#/$defs/sha"
+    },
+    "selftest_cases": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "wired_into_package_validator": {
+     "const": true
+    }
+   }
+  },
+  "docEntry": {
+   "type": "object",
+   "required": [
+    "no",
+    "name",
+    "layer",
+    "audience"
+   ],
+   "properties": {
+    "no": {
+     "type": "string"
+    },
+    "name": {
+     "type": "string"
+    },
+    "layer": {
+     "enum": [
+      "court",
+      "internal"
+     ]
+    },
+    "audience": {
+     "enum": [
+      "法院",
+      "内部办案"
+     ]
+    },
+    "conditional_gate": {
+     "type": "boolean"
+    },
+    "default_closed": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  }
+ }
+}

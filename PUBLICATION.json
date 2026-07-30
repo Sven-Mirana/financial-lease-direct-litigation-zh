@@ -1,0 +1,26 @@
+{
+  "schema": "codex.github-publication/v1",
+  "repository": "Sven-Mirana/financial-lease-direct-litigation-zh",
+  "visibility": "public",
+  "authorized_at": "2026-07-29",
+  "source_archive": "融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28.zip",
+  "source_archive_sha256": "16be2fc47cb61d9249207e89b29f670caa479e8d3e3fea34e5765096ab3fb08a",
+  "release_tag": "v2026.07.28",
+  "transformations": {
+    "outer_archive_directory_removed": true,
+    "macos_metadata_and_bytecode_removed": true,
+    "local_home_prefix_redacted_to": "${HOME}",
+    "redacted_file_count": 30,
+    "release_hotfixes": [],
+    "checksum_cycle_entries_removed": [
+      "payload/SHA256SUMS.txt -> payload/checksums.sha256",
+      "payload/checksums.sha256 -> payload/SHA256SUMS.txt"
+    ],
+    "sealed_desktop_archive_modified": false
+  },
+  "remaining_boundaries": {
+    "geo_activation": false,
+    "automatic_installation": false,
+    "court_submission": false
+  }
+}

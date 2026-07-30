@@ -1,0 +1,125 @@
+{
+ "schema": "gaotao.six-package.license-provenance/v1",
+ "authorization_basis": "1785256236821-user",
+ "independent_rights_proof_status": "not-established-locally for proprietary donor entities",
+ "external_distribution_gate": "independent rights proof required before any upload, external transfer or public release",
+ "entities": [
+  {
+   "path-or-scope": "payload/",
+   "source-root": "${HOME}/Desktop/实验/融资租赁合同纠纷（直租）免费开源版V1.1.0-rc.2-r2-VIS-2026-07-28",
+   "source-sha256": "c00ffecfce1267e84606433f049a48e65ca439f54425400a603ea06f81c0546a",
+   "original-license": "CC-BY-4.0 donor子集＋GPL-3.0新写",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "root 1785256236821（权利人再许可/确认GPL-3.0-only）",
+   "author": "李时瑀律师"
+  },
+  {
+   "path-or-scope": "LICENSE",
+   "source-root": "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28",
+   "source-sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+   "original-license": "text-of-license(GPL-3.0)",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "新写实体GPL-3.0原生",
+   "author": "李时瑀律师"
+  },
+  {
+   "path-or-scope": "SKILL.md",
+   "source-root": "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28",
+   "source-sha256": "eb3723b867a01b08060a0accbc2022a92917226f74b96fe409d92a5f0b269790",
+   "original-license": "新写",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "新写实体GPL-3.0原生",
+   "author": "李时瑀律师"
+  },
+  {
+   "path-or-scope": "README.md",
+   "source-root": "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28",
+   "source-sha256": "0f023bc6222aaccaff6c3ba2a715fd7121dd8651e035d7a69bac9b3b3d059893",
+   "original-license": "新写",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "新写实体GPL-3.0原生",
+   "author": "李时瑀律师"
+  },
+  {
+   "path-or-scope": "NOTICE",
+   "source-root": "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28",
+   "source-sha256": "15196d5aec40ecc9ecc9958dd7730bf70b2ea0eaffd24c79e535fe103d2d685f",
+   "original-license": "新写",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "新写实体GPL-3.0原生",
+   "author": "李时瑀律师"
+  },
+  {
+   "path-or-scope": "AUTHOR.json",
+   "source-root": "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28",
+   "source-sha256": "afe5c64ebec93a3d3afafe67a4a2e883ddd25dc8c7a0afbec71de5b1f8537d0f",
+   "original-license": "新写",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "新写实体GPL-3.0原生",
+   "author": "李时瑀律师"
+  },
+  {
+   "path-or-scope": "payload内部逐donor细账",
+   "source-root": "${HOME}/Desktop/实验/融资租赁合同纠纷（直租）免费开源版V1.1.0-rc.2-r2-VIS-2026-07-28",
+   "source-sha256": "c00ffecfce1267e84606433f049a48e65ca439f54425400a603ea06f81c0546a",
+   "original-license": "见payload/LICENSE-PROVENANCE.json donor_entity_audit（45/48、75/78、49/51逐实体old/new sha）",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "沿革记录保留；整包目标许可以root 1785256236821为准",
+   "author": "李时瑀律师"
+  },
+  {
+   "path-or-scope": "evidence/",
+   "source-root": "本包E2E/总验现场产出",
+   "source-sha256": "de73f90c512622de0938fbbe02818e6ac67fb8b6153b40eb8ab9f895273c37f2",
+   "original-license": "GPL-3.0-only（新产出）",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "验证产物65文件；脱敏口径（全包脱敏扫描收据）",
+   "author": "李时瑀律师"
+  },
+  {
+   "path-or-scope": "DESENSITIZE-SCAN-RECEIPT.json",
+   "source-root": "本包构建",
+   "source-sha256": "f11b9a4db50171c3e0826fdcb86c7739adb1b963bf13ab6aecced8d90f544651",
+   "original-license": "新写",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "交付元数据",
+   "author": "李时瑀律师"
+  },
+  {
+   "path-or-scope": "PACKAGE-MANIFEST.json",
+   "source-root": "本包构建",
+   "source-sha256": "abb1cbdcba29f2a04fe0938f1066589549e8f710e4a7910413079ba7967757eb",
+   "original-license": "新写",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "交付元数据",
+   "author": "李时瑀律师"
+  },
+  {
+   "path-or-scope": "PACKAGE-RECEIPT.json",
+   "source-root": "本包构建",
+   "source-sha256": "自指/后封实体（哈希见重封后SUMS与外置detached receipt）",
+   "original-license": "新写",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "交付元数据（双层收据内层）",
+   "author": "李时瑀律师"
+  },
+  {
+   "path-or-scope": "SHA256SUMS.txt",
+   "source-root": "本包构建",
+   "source-sha256": "自指/后封实体（哈希见重封后SUMS与外置detached receipt）",
+   "original-license": "新写",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "交付元数据（全册（覆盖除自身外全部））",
+   "author": "李时瑀律师"
+  },
+  {
+   "path-or-scope": "LICENSE-PROVENANCE.json",
+   "source-root": "本包构建",
+   "source-sha256": "自指/后封实体（哈希见重封后SUMS与外置detached receipt）",
+   "original-license": "新写",
+   "target-license": "GPL-3.0-only",
+   "compatibility-or-relicense-basis": "交付元数据（逐实体权利账本身）",
+   "author": "李时瑀律师"
+  }
+ ]
+}

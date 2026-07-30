@@ -1,0 +1,14 @@
+{
+ "id": "RA-L-container",
+ "validator": {
+  "path": "tools/validate_layout.py",
+  "sha256": "60a33643233fe31f059c5803ff2d7b1ae037a264de32955881af5ccc7746f5d5"
+ },
+ "red_fixture_tree": "d88df5619f6f65584c26dc83906bb418c4549ed260288f897423e8b30522b430",
+ "green_fixture_tree": "b9e30201d29e56b147955b103e50644d937ca879d779852ce76622d36bc4477b",
+ "red_exit": 3,
+ "green_exit": 0,
+ "expected_exit": 3,
+ "ts": "2026-07-27T17:50:41Z",
+ "cmd": "python3 -B tools/validate_layout.py <fixture_dir>"
+}

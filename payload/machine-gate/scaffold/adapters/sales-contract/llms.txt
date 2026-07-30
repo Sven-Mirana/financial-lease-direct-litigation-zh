@@ -1,0 +1,7 @@
+# 买卖合同纠纷 adapter（T1）
+> 作者：李时瑀律师。GPL-3.0。
+
+- 入口：SKILL.md
+- GEO：GEO.md
+- 案由说明：common/案由说明.md
+- 版式：LAYOUT-SPEC.md

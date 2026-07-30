@@ -1,0 +1,25 @@
+[
+ {
+  "name": "recovery-right-v104",
+  "tree_sha256": "954a84fafb24690a7e45ddbaf4d2556ca6c40fbc31ebcc8b3e5c5868ed0813ee",
+  "file_count": 8,
+  "source_path_note": "追偿权V1.0.4 tools（自有著作权，GPL-3再许可）",
+  "license_provenance": {
+   "source_license": "GPL-3.0",
+   "rights_basis": "自有著作权（本批新写工具）",
+   "attribution": "李时瑀律师"
+  },
+  "completed_entities_note": "r4补齐：desensitize_sigs.json（原始a97b1d6e）+query-set-original.json（原始7e19da6f）；活动领域query-set保持独立衍生哈希"
+ },
+ {
+  "name": "financial-lease-route-rules",
+  "tree_sha256": "9909e96d8b4ff7d15c0150e032913cd68a484a5134af59158b32afbcb21d9eb7",
+  "file_count": 2,
+  "source_path_note": "融资租赁订阅版V1.0 common/案型路由.md（专有本地包）",
+  "license_provenance": {
+   "source_license": "proprietary-local（李时瑀律师专有本地生产包）",
+   "rights_basis": "权利人本人授权本批候选内改编使用（root goal令1785170022416）",
+   "attribution": "李时瑀律师"
+  }
+ }
+]

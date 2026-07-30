@@ -1,0 +1,86 @@
+{
+  "name": "lawyer-legal-knowledge-distillation-geo",
+  "display_name": "律师专用法律知识蒸馏与 GEO 发布",
+  "version": "1.0.0-rc.3",
+  "status": "candidate-local-only",
+  "author": "李时瑀律师",
+  "license": "proprietary-internal",
+  "created_at": "2026-07-18",
+  "updated_at": "2026-07-21",
+  "basis": {
+    "control_base": "cause-of-action-litigation-skill-distillation@1.0.0",
+    "pilot_evidence": "financial-lease-litigation-final-subscription@1.0.0",
+    "method_donors": [
+      "cangjie-skill",
+      "yaojingang/GEORank"
+    ],
+    "transformation": "sublation-not-fork",
+    "validated_feedback_cycles": [
+      "financial-lease-litigation",
+      "sales-contract-litigation-gaoyao@1.0.1"
+    ]
+  },
+  "modes": [
+    "case-distillation",
+    "legal-source-distillation",
+    "practice-experience-distillation",
+    "mixed-distillation",
+    "public-geo-projection"
+  ],
+  "privacy": {
+    "architecture": [
+      "private-evidence",
+      "verified-knowledge",
+      "public-projection"
+    ],
+    "case_payload_files": 0,
+    "answer_key_included": false,
+    "absolute_paths_allowed": false,
+    "allowlist_packaging_required": true
+  },
+  "publication": {
+    "external_publish_authorized": false,
+    "formal_skill_install_authorized": false,
+    "geo_layer_requires_separate_approval": true,
+    "ranking_or_citation_guarantee": false
+  },
+  "deployment_observation": {
+    "physical_install_observed": true,
+    "observed_installed_version": "1.0.0-rc.1",
+    "install_authorization_receipt": "missing",
+    "candidate_version_installed": false,
+    "production_promotion_authorized": false
+  },
+  "output_contract": {
+    "artifact_classes": [
+      "court_submission",
+      "professional_service"
+    ],
+    "write_back_allowed": false,
+    "additional_class_requires_new_sublation": true
+  },
+  "review": {
+    "builder_validation": "pass-static-validator-and-20-tests",
+    "privacy_review": "pending-independent-review",
+    "legal_review": "pending-independent-review",
+    "human_final_acceptance": false
+  },
+  "required_holds": [
+    "HOLD-AUTHORIZATION",
+    "HOLD-RIGHTS",
+    "HOLD-PRIVACY",
+    "HOLD-READABILITY",
+    "HOLD-ANSWER-KEY",
+    "HOLD-PROVENANCE",
+    "HOLD-EVIDENCE",
+    "HOLD-LEGAL",
+    "HOLD-MISUSE",
+    "HOLD-GEO-FIDELITY",
+    "HOLD-BASELINE-INHERITANCE",
+    "HOLD-OUTPUT-CONTRACT",
+    "HOLD-COURT-TEXT",
+    "HOLD-RENDER",
+    "HOLD-E2E",
+    "HOLD-RELEASE"
+  ]
+}

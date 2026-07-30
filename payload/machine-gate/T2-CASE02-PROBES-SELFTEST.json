@@ -1,0 +1,7 @@
+{
+ "probe_vs_ascii_gate_conflicts": [],
+ "green_probe_missing": [],
+ "green_ascii_hits": 0,
+ "red_ascii_hits": 2,
+ "verdict": "PASS"
+}

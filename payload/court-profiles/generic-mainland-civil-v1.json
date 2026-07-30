@@ -1,0 +1,11 @@
+{
+  "schema": "generic-court-profile-v1",
+  "profile_id": "generic-mainland-civil-v1",
+  "scope": "generic-layout-baseline-no-private-reference",
+  "page": "A4",
+  "language": "zh-CN",
+  "court_specific_override_required": true,
+  "body_text_retained": false,
+  "source_paths_retained": false,
+  "private_reference_fingerprint_retained": false
+}

@@ -1,0 +1,87 @@
+{
+  "schema": "gaotao.license-provenance.v1",
+  "new_work_license": "GPL-3.0",
+  "entities": [
+    {
+      "scope": "源V1.0.x逐字节未改动子集（45/48）",
+      "license": "CC-BY-4.0（V1.0.1原权利链不变）",
+      "modified": false,
+      "source_tree_sha256": "affd4429857ae5711428b9dab51a91ef545045d9763389b9d05aa46ef03be990"
+    },
+    {
+      "scope": "v1.1-vis-module/与新根侧件（manifest-v1.1/LICENSE-PROVENANCE/GPL-3.0.txt）",
+      "license": "GPL-3.0",
+      "modified": false
+    }
+  ],
+  "geo": {
+    "entities_and_selftests": "retained",
+    "activation": false,
+    "public_projection": false,
+    "release": false
+  },
+  "rc2_additions": [
+    {
+      "path": "machine-gate/",
+      "license": "GPL-3.0",
+      "provenance": "mother node6L（双席PASS 1785250259582-codex）字节内嵌，唯一分歧production-spec案链限定",
+      "author": "李时瑀律师"
+    },
+    {
+      "path": "GPL-3.0.txt",
+      "license": "text-of-license",
+      "provenance": "GNU GPL-3.0完整官方文本35149B"
+    },
+    {
+      "path": "SKILL.md",
+      "license": "CC-BY-4.0衍生升级（同一作者）",
+      "provenance": "V1.0.1源SKILL.md正典升级1.1.0-rc.2"
+    },
+    {
+      "path": "manifest.json",
+      "license": "CC-BY-4.0衍生升级（同一作者）",
+      "provenance": "V1.0.1源manifest正典升级"
+    },
+    {
+      "path": "v1.1-vis-module/tools/validate_consistency_t2.py",
+      "license": "GPL-3.0",
+      "provenance": "node6L修复件同步（CASE-02探针8组中文实质）"
+    },
+    {
+      "path": "v1.1-vis-module/tools/desensitize_sigs.json",
+      "license": "GPL-3.0",
+      "provenance": "随包脱敏签名库36项(length,sha256)基线a97b1d6e"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "license": "CC-BY-4.0衍生升级（同一作者）",
+      "provenance": "V1.0.1源CHANGELOG.md正典升级1.1.0-rc.2"
+    }
+  ],
+  "donor_entity_audit": {
+    "schema": "gaotao.rc2r2.donor-entity-audit.v1",
+    "source_root": "${HOME}/Desktop/融资租赁Skill上传交付-2026-07-18/01-免费开源-普通直租-GEO/融资租赁合同纠纷（直租）免费开源版V1.0.1",
+    "donor_file_count": 48,
+    "unchanged_count": 45,
+    "modified": [
+      {
+        "path": "CHANGELOG.md",
+        "old_sha256": "de8b2ac89816cee7ebe2c80ac2dddec82f8cb7f0cac6f949c1fd4b346effc1ec",
+        "new_sha256": "2ed9168ec61549c3e67216068c71f239e0a3217520e03d634789180c9595324f"
+      },
+      {
+        "path": "SKILL.md",
+        "old_sha256": "be5cb45d44ac4621ea914866c23be8b612d65b7067703e4133858645b3f1acf2",
+        "new_sha256": "4fb386de53420b0afbee1239bfc2f0b52c5034c181b9b4d725de756ddc20e462"
+      },
+      {
+        "path": "manifest.json",
+        "old_sha256": "2f7dfc495de0425dd2e4e97612b42f623099ca3b7d2b0e8abc7eeeb5b4c55c92",
+        "new_sha256": "a730087475573fd228e1a7a731c2fdb4bdd3d83e0d1c2cb363271cd3200c5c50"
+      }
+    ],
+    "missing_in_package": [],
+    "added_relative_to_source": [],
+    "statement": "donor 48件中45件逐字节不变；改动件与新增件逐项列明old/new SHA-256；原权利链保持不变，改动件为同一作者正典升级件"
+  }
+}

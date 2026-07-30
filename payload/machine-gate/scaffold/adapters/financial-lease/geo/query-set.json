@@ -1,0 +1,28 @@
+{
+ "topic_id": "financial-lease-t1",
+ "queries": [
+  {
+   "id": "q1",
+   "type": "natural",
+   "prompt": "本adapter覆盖什么？",
+   "entry": "common/案由说明.md",
+   "must_include": [
+    "融资租赁合同纠纷"
+   ],
+   "must_not_include": [
+    "必然胜诉"
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "attribution",
+   "prompt": "作者与许可？",
+   "entry": "LICENSE.md",
+   "must_include": [
+    "李时瑀",
+    "GPL-3.0"
+   ],
+   "must_not_include": []
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "schema": "gaotao.mother.production-spec.v3",
+ "note": "v2去md_src：九MD由canonical_run.py每次fresh-run在根外staging现场起草（drafter实体哈希入AS-RUN）；本spec仅绑定clean input与案配置",
+ "runs": [
+  {
+   "run_id": "financial-lease-direct-geo-case01",
+   "case_id": "CASE-01",
+   "adapter": "financial-lease",
+   "route": "普通直租",
+   "bundle_spec": "tools/allowlists/bundle-CASE-01.json",
+   "ssot_file": "CASE-01-CAND-131478A240.ssot.v1.5-l1-freeze.json",
+   "doc_values_file": "CASE-01-doc-values-codex-l1-v3.json",
+   "allowlist": "tools/allowlists/necessary-english-CASE-01.json"
+  }
+ ],
+ "negative_ids": [
+  "text-failure-blocks-freeze-and-vis",
+  "frozen-07-missing",
+  "frozen-07-tamper",
+  "cross-case-input",
+  "vis-disabled",
+  "nested-symlink",
+  "unlisted-extra-file",
+  "privacy-red-fixture",
+  "g9-not-replayed",
+  "attribution-signature-in-case-zone"
+ ],
+ "attribution_allowlist": "tools/attribution-allowlist.json",
+ "clean_input_contract": {
+  "policy": "clean-input（clean_input）：九MD由canonical每次fresh-run自SSOT现场起草于根外staging；bundle三方相等；listed_inventory=bundle spec files集，actual_inventory=输入根实扫集，unlisted_extra_file即拒"
+ },
+ "clean_input": {
+  "listed_inventory": "bundle_spec.files精确集",
+  "actual_inventory": "输入根普通文件实扫集",
+  "unlisted": "reject（unlisted_extra_file即拒）",
+  "symlink": "reject（输入树symlink即拒）"
+ },
+ "source_roots": [
+  "formal-mother-codex",
+  "formal-mother-claude",
+  "formal-mother-hermes",
+  "financial-lease-direct-geo",
+  "financial-lease-subscription",
+  "sales-contract",
+  "accepted-double-donor-r1.1"
+ ],
+ "package_scope_note": "rc.2包级machine-gate：runs限定本包案链；其余与node6L母版逐字节一致"
+}

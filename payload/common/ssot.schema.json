@@ -1,0 +1,117 @@
+{
+  "schema_id": "financial-lease-ssot-v1.1",
+  "package_version": "1.0.1",
+  "scope": "financing-lease-contract-dispute-filing-stage-only",
+  "case_code_pattern": "^CASE-[A-Z0-9][A-Z0-9-]{1,31}$",
+  "validation_modes": [
+    "production-intake",
+    "retrospective-benchmark"
+  ],
+  "validation_context_template": {
+    "mode": "production-intake",
+    "cutoff": null,
+    "cutoff_basis": "",
+    "input_manifest_sha256": "",
+    "answer_key_manifest_sha256": "",
+    "input_file_count": 0,
+    "answer_key_file_count": 0,
+    "content_overlap_count": 0,
+    "benchmark_manifest_verdict": "HOLD",
+    "answer_key_isolation_mode": "",
+    "input_temporal_audit_sha256": "",
+    "input_temporal_audit_verdict": "HOLD",
+    "input_temporal_files_reviewed": 0,
+    "input_temporal_pre_cutoff_count": 0,
+    "input_temporal_post_cutoff_count": 0,
+    "input_temporal_uncertain_count": 0,
+    "answer_key_isolated": false,
+    "draft_freeze_sha256": "",
+    "answer_key_opened_after_draft_freeze": false,
+    "phase": "input-frozen"
+  },
+  "routes": [
+    "ordinary-direct",
+    "HOLD-ROUTE"
+  ],
+  "field_statuses": [
+    "verified",
+    "single-source",
+    "ocr-only",
+    "conflict",
+    "missing",
+    "not-applicable"
+  ],
+  "field_template": {
+    "value": null,
+    "status": "missing",
+    "source_locator": "",
+    "reviewer": "",
+    "updated_at": "",
+    "used_by_claims": [],
+    "used_by_documents": []
+  },
+  "required_fields": [
+    "material_readability",
+    "primary_route",
+    "route_hold",
+    "claimant",
+    "defendants",
+    "contract_ids",
+    "asset_description",
+    "claim_list",
+    "claim_amounts",
+    "principal_or_rent_balance",
+    "calculation_base_date",
+    "evidence_ids",
+    "jurisdiction",
+    "has_effective_judgment_or_mediation",
+    "has_withdrawal_or_arbitration",
+    "repeat_filing_risk",
+    "execution_materials_as_clue_only",
+    "prior_proceeding_review",
+    "legal_text_status",
+    "court_profile_id"
+  ],
+  "blocking_fields": [
+    "material_readability",
+    "primary_route",
+    "claimant",
+    "defendants",
+    "claim_list",
+    "claim_amounts",
+    "principal_or_rent_balance",
+    "calculation_base_date",
+    "evidence_ids",
+    "jurisdiction",
+    "prior_proceeding_review",
+    "court_profile_id"
+  ],
+  "document_layers": {
+    "L1": {
+      "name": "court-filing",
+      "documents": ["complaint", "evidence-index"],
+      "audience": "court",
+      "filing_status": "for-filing-only-when-all-p0-gates-pass"
+    },
+    "L2": {
+      "name": "non-filing-professional-service",
+      "documents": [
+        "agency-brief",
+        "legal-opinion",
+        "contract-review",
+        "missing-materials",
+        "cross-examination-plan",
+        "formal-cross-examination-only-after-opponent-evidence"
+      ],
+      "audience": ["client", "internal"]
+    }
+  },
+  "risk_tuple": {
+    "severity": ["fatal", "major", "general"],
+    "likelihood": ["high", "medium", "low", "unknown"],
+    "impact_on_claim": ["delete", "amend", "downgrade", "filing-ok-but-win-or-recovery-risk"],
+    "evidence_basis": "evidence-id-or-missing",
+    "forbidden": "fabricated-percentages"
+  },
+  "overall_rule": "any-p0-or-dual-gate-fail-means-hold"
+}

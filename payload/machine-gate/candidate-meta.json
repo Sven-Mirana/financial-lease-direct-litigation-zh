@@ -1,0 +1,23 @@
+{
+ "schema": "gaotao.mother-candidate.meta.v1",
+ "version": "1.0.0-r4",
+ "canonical_entry": "tools/canonical_run.py",
+ "canonical_sha256": "94a73ab84a6b557094f25c4812288b99e76901e4ea75d7ca7f50775112f7e5ed",
+ "gate_entry": "tools/mother_gate.py",
+ "gate_sha256": "4d5a32cadd4723deca2ab3e4ffbd0d6543d586044742f0f3cab5ebfc610adb22",
+ "negative_ids": [
+  "text-failure-blocks-freeze-and-vis",
+  "frozen-07-missing",
+  "frozen-07-tamper",
+  "cross-case-input",
+  "vis-disabled",
+  "nested-symlink",
+  "unlisted-extra-file",
+  "privacy-red-fixture",
+  "g9-not-replayed",
+  "attribution-signature-in-case-zone"
+ ],
+ "mother_source": "formal-mother-codex（零改动）",
+ "production_spec_sha256": "f3642024639f723154f38c54041c56334155392b9ea1c56289892ea06e04e10c",
+ "attribution_allowlist_sha256": "b7dd35bff4df613e9cf50b4fda28973a05685d84d98c967a9ff502e0a12cd0b8"
+}

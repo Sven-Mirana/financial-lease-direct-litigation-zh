@@ -1,0 +1,14 @@
+{
+  "schema_id": "synthetic-ordinary-direct-v1",
+  "mode": "retrospective-benchmark",
+  "synthetic": true,
+  "route": "ordinary-direct",
+  "signals": {
+    "independent_seller": "verified-synthetic",
+    "purchase_payment": "verified-synthetic",
+    "delivery_acceptance": "verified-synthetic",
+    "rent_schedule": "verified-synthetic"
+  },
+  "answer_key": "CLOSED/ISOLATED",
+  "real_party_data": false
+}

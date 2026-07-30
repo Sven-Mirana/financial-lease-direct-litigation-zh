@@ -1,0 +1,543 @@
+{
+ "schema": "gaotao.mother.canonical-as-run.v1",
+ "version": "1.0.0-r4",
+ "candidate_tree_sha256": "a71817dac5507dda18724a6f55157c1b6a577fe870ca284ee3c1f83f50cb491b",
+ "negatives_receipts_dir": "negatives/",
+ "contract_sha256": "35e1e7df483f45273e4931d5512b7abb8be21cb2bc5bcbc38620e03f219e5da8",
+ "canonical_sha256": "94a73ab84a6b557094f25c4812288b99e76901e4ea75d7ca7f50775112f7e5ed",
+ "attribution_allowlist": [
+  {
+   "relpath": "mother/LICENSE.md",
+   "sha256": "819be5e661a9fc847026726ce8b1385fd046065c0d4ac0c678eec3ede8556ab8"
+  },
+  {
+   "relpath": "mother/manifest.json",
+   "sha256": "de94f78facf3331e3e9d02176c050619f51b03eb0e44bfb7ef61af56b4c92de3"
+  },
+  {
+   "relpath": "mother/references/08-方法来源与原创边界.md",
+   "sha256": "04a3e2bb329b5d889cd4f0fbbda94cd75dd1ef007205e689f33df46671028c58"
+  },
+  {
+   "relpath": "scaffold/adapters/financial-lease/GEO.md",
+   "sha256": "816f6ffc6cc68ca4f846e1aae5bfd690ac6c7d4c68ab06fac29889b5f47a5302"
+  },
+  {
+   "relpath": "scaffold/adapters/financial-lease/LICENSE.md",
+   "sha256": "fd8aa957681b7295880db23d227e6e60da8eb0e28d0f909b85dff8e3d8038283"
+  },
+  {
+   "relpath": "scaffold/adapters/financial-lease/adapter.json",
+   "sha256": "689cca2d4d5612de747e06cf38da553cf29af2607eb6d43ec0ad40127c1e1341"
+  },
+  {
+   "relpath": "scaffold/adapters/financial-lease/donors/DONORS-META.json",
+   "sha256": "7ac5efb71c445d1c831d57a58cfebd67b451f55980d3e461cd2b412dacee856b"
+  },
+  {
+   "relpath": "scaffold/adapters/financial-lease/donors/financial-lease-route-rules/案型路由.md",
+   "sha256": "aa66057e153c55dd79af0fa662562f8322e4caf5278017c0c43bc74c14c2cdb2"
+  },
+  {
+   "relpath": "scaffold/adapters/financial-lease/donors/recovery-right-v104/query-set-original.json",
+   "sha256": "7e19da6ff3873c9488ffd405c16df868cfe652af55f35de37b439534da4b0ef3"
+  },
+  {
+   "relpath": "scaffold/adapters/financial-lease/geo/query-set.json",
+   "sha256": "a935d9ab1c2c0807a85fe7986dc5d78a932e24495da047a23628aca9fda4216e"
+  },
+  {
+   "relpath": "scaffold/adapters/financial-lease/llms.txt",
+   "sha256": "f46904fea6fddde97c831f91071f2bd7f4c26e5279c17168b02543f0cf8d057b"
+  },
+  {
+   "relpath": "scaffold/adapters/sales-contract/GEO.md",
+   "sha256": "48ff7392582c67f685775bb0b3f0a3620a445956c3f7277783f36507e35ca87c"
+  },
+  {
+   "relpath": "scaffold/adapters/sales-contract/LICENSE.md",
+   "sha256": "fd8aa957681b7295880db23d227e6e60da8eb0e28d0f909b85dff8e3d8038283"
+  },
+  {
+   "relpath": "scaffold/adapters/sales-contract/adapter.json",
+   "sha256": "b4fc9553277f9d2b33701bf81ebf8d83e432cd1d8e01080f0c3f950d4461f120"
+  },
+  {
+   "relpath": "scaffold/adapters/sales-contract/donors/DONORS-META.json",
+   "sha256": "dde5d6dbba44e2167057464288eb92896741905c738fb7715919183a6ecf23e8"
+  },
+  {
+   "relpath": "scaffold/adapters/sales-contract/donors/recovery-right-v104/query-set-original.json",
+   "sha256": "7e19da6ff3873c9488ffd405c16df868cfe652af55f35de37b439534da4b0ef3"
+  },
+  {
+   "relpath": "scaffold/adapters/sales-contract/geo/query-set.json",
+   "sha256": "93df87a39bd87007fdc30d84649e387f33d00cff732b7ef8b0bd7b670dcc43c4"
+  },
+  {
+   "relpath": "scaffold/adapters/sales-contract/llms.txt",
+   "sha256": "33d96c07157b686a4411b57a6bf7bc69297260ed5fdc24aa0c7d519d91f1cabe"
+  }
+ ],
+ "negative_ids_registered": [
+  "text-failure-blocks-freeze-and-vis",
+  "frozen-07-missing",
+  "frozen-07-tamper",
+  "cross-case-input",
+  "vis-disabled",
+  "nested-symlink",
+  "unlisted-extra-file",
+  "privacy-red-fixture",
+  "g9-not-replayed",
+  "attribution-signature-in-case-zone"
+ ],
+ "runs": [
+  {
+   "run_id": "financial-lease-direct-geo-case01",
+   "ok": true
+  }
+ ],
+ "subprocess_records": [
+  {
+   "label": "financial-lease-direct-geo-case01:privacy-md",
+   "cmd": [
+    "/usr/local/bin/python3",
+    "-B",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate/tools/validate_privacy_t2.py",
+    "--phase",
+    "md",
+    "--md-src",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/md"
+   ],
+   "exit": 0,
+   "stdout_sha256": "b4eafeb592b75098f1fb213c22e4a99c497b1d3320ad1894d6499a8ab603d87d",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:convert",
+   "cmd": [
+    "/usr/local/bin/python3",
+    "-B",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate/tools/md_to_docx_r1.py",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/md",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx"
+   ],
+   "exit": 0,
+   "stdout_sha256": "12d59963cfb84b91203a62da76d325c6ea8a112336d0b5255666a3f47e737c88",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:soffice",
+   "cmd": [
+    "${HOME}/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/soffice",
+    "--headless",
+    "--convert-to",
+    "pdf",
+    "--outdir",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx/01-民事起诉状.docx",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx/02-证据目录.docx",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx/03-合同审查方案.docx",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx/04-材料缺失清单.docx",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx/05-代理词.docx",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx/06-法律意见书.docx",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx/07-诉讼案件办案方案工作底稿.docx",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx/08-质证预案.docx",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx/09-条件性正式质证意见生成门.docx"
+   ],
+   "exit": 0,
+   "stdout_sha256": "0e2795a2916886317e9f4e13df453466f77cdb6213a1d530d1365cae2db21ae4",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:pdfinfo:01",
+   "cmd": [
+    "pdfinfo",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/01-民事起诉状.pdf"
+   ],
+   "exit": 0,
+   "stdout_sha256": "06938677005c505a9cfb991a261232500df3e1ce2fcad4f83253f5043ea83fde",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:ppm:01",
+   "cmd": [
+    "pdftoppm",
+    "-png",
+    "-r",
+    "96",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/01-民事起诉状.pdf",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/preview/01-民事起诉状-页"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:pdfinfo:02",
+   "cmd": [
+    "pdfinfo",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/02-证据目录.pdf"
+   ],
+   "exit": 0,
+   "stdout_sha256": "1abbe6ad7feffb2d651ca2f1a72d1287c5ea1c2bf6062827a012f34b968fd0b9",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:ppm:02",
+   "cmd": [
+    "pdftoppm",
+    "-png",
+    "-r",
+    "96",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/02-证据目录.pdf",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/preview/02-证据目录-页"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:pdfinfo:03",
+   "cmd": [
+    "pdfinfo",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/03-合同审查方案.pdf"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e46975b5b4cb149291b25391eecd127195ebd69c714ef8245feee9c1ba04f558",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:ppm:03",
+   "cmd": [
+    "pdftoppm",
+    "-png",
+    "-r",
+    "96",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/03-合同审查方案.pdf",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/preview/03-合同审查方案-页"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:pdfinfo:04",
+   "cmd": [
+    "pdfinfo",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/04-材料缺失清单.pdf"
+   ],
+   "exit": 0,
+   "stdout_sha256": "c0db260a39fe2f27d7d6afb8235abc4b657d2908962744062fa404d94751fd7a",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:ppm:04",
+   "cmd": [
+    "pdftoppm",
+    "-png",
+    "-r",
+    "96",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/04-材料缺失清单.pdf",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/preview/04-材料缺失清单-页"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:pdfinfo:05",
+   "cmd": [
+    "pdfinfo",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/05-代理词.pdf"
+   ],
+   "exit": 0,
+   "stdout_sha256": "7337d28fbcb57514622b710a070da95e8ed9ab2e81d9ff209eca5979fa73a078",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:ppm:05",
+   "cmd": [
+    "pdftoppm",
+    "-png",
+    "-r",
+    "96",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/05-代理词.pdf",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/preview/05-代理词-页"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:pdfinfo:06",
+   "cmd": [
+    "pdfinfo",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/06-法律意见书.pdf"
+   ],
+   "exit": 0,
+   "stdout_sha256": "6e9af16646bcbd206ba60a7afdf66b5caf40ea7c26080471d33faae4250f8ca9",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:ppm:06",
+   "cmd": [
+    "pdftoppm",
+    "-png",
+    "-r",
+    "96",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/06-法律意见书.pdf",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/preview/06-法律意见书-页"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:pdfinfo:07",
+   "cmd": [
+    "pdfinfo",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/07-诉讼案件办案方案工作底稿.pdf"
+   ],
+   "exit": 0,
+   "stdout_sha256": "88c42e3f2bfc3e425f1d764103cc9f01eb9237f2546ce72339ee77af2ae7b004",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:ppm:07",
+   "cmd": [
+    "pdftoppm",
+    "-png",
+    "-r",
+    "96",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/07-诉讼案件办案方案工作底稿.pdf",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/preview/07-诉讼案件办案方案工作底稿-页"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:pdfinfo:08",
+   "cmd": [
+    "pdfinfo",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/08-质证预案.pdf"
+   ],
+   "exit": 0,
+   "stdout_sha256": "cd81bc83ae97e6fffec88ba7b9b200976acf01d5e45b7f198f8b4495e65d733a",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:ppm:08",
+   "cmd": [
+    "pdftoppm",
+    "-png",
+    "-r",
+    "96",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/08-质证预案.pdf",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/preview/08-质证预案-页"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:pdfinfo:09",
+   "cmd": [
+    "pdfinfo",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/09-条件性正式质证意见生成门.pdf"
+   ],
+   "exit": 0,
+   "stdout_sha256": "23c4705b0987b4060a54830b05f7beee6fb2c49cfba642a7649e717dfc247c0b",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:ppm:09",
+   "cmd": [
+    "pdftoppm",
+    "-png",
+    "-r",
+    "96",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf/09-条件性正式质证意见生成门.pdf",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/preview/09-条件性正式质证意见生成门-页"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:gate:provenance",
+   "cmd": [
+    "/usr/local/bin/python3",
+    "-B",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate/tools/validate_provenance_t2.py",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/md",
+    "${HOME}/Desktop/实验/7.17盲评/02-CASE-01-普通直租-实体PASS/CASE-01-l1-v3",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate/scaffold/adapters/financial-lease",
+    "024105ca8e7af10ebf8d8bb3c00ec9f2d8be68b5e3391bc5cd3ace4fe62e3ac5"
+   ],
+   "exit": 0,
+   "stdout_sha256": "154c3a42a1942e5e85f280a39455d6d81183c2767e71351c8970028b42b937fd",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:gate:g15",
+   "cmd": [
+    "/usr/local/bin/python3",
+    "-B",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate/tools/validate_g15_t2.py",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/md/DRAFT-PROVENANCE.json"
+   ],
+   "exit": 0,
+   "stdout_sha256": "abd0222d6c77fbb50a200ea3fa11ba8283e90b03bae76639e4be4d024c3b124a",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:gate:consistency",
+   "cmd": [
+    "/usr/local/bin/python3",
+    "-B",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate/tools/validate_consistency_t2.py",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/md/DRAFT-PROVENANCE.json"
+   ],
+   "exit": 0,
+   "stdout_sha256": "bfa6258e0e56142cb4b6324ade563252f856b928899936265f8593b07e0704fe",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:gate:layout",
+   "cmd": [
+    "/usr/local/bin/python3",
+    "-B",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate/scaffold/adapters/financial-lease/tools/validate_layout.py",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e1e9b46870b485d4732f7a36ca33c1b6d17d15e1cb3a5cfc2e8f2bdff89ed1d0",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:gate:layout-extra",
+   "cmd": [
+    "/usr/local/bin/python3",
+    "-B",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate/tools/validate_layout_extra_t2.py",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx"
+   ],
+   "exit": 0,
+   "stdout_sha256": "7717997f900a88f4c150b51cb4309e60102dd8968b9c43600763d189a7dca4dc",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:gate:chinese",
+   "cmd": [
+    "/usr/local/bin/python3",
+    "-B",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate/tools/validate_chinese_t2.py",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx",
+    "--allow",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/allow.json"
+   ],
+   "exit": 0,
+   "stdout_sha256": "06c20009c01703ce7515cb73afade85c2d53774536de1c1803efaa29a723568f",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:gate:privacy-art",
+   "cmd": [
+    "/usr/local/bin/python3",
+    "-B",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate/tools/validate_privacy_t2.py",
+    "--phase",
+    "artifacts",
+    "--docx-dir",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/docx",
+    "--pdf-dir",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/pdf"
+   ],
+   "exit": 0,
+   "stdout_sha256": "20164c44eca0233f38fe59af3326be3bb15f3423e64a5827f1e81354ac0b0ec1",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:vis:01",
+   "cmd": [
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "--headless",
+    "--disable-gpu",
+    "--screenshot=${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/vis/01-主体关系图.png",
+    "--window-size=1600,900",
+    "--hide-scrollbars",
+    "file://${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/vis/01-主体关系图.svg"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "6ddb016e0cc3915d3e12c73d51526bc43a930990ae1d939c30df87cc8dbb0097"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:vis:02",
+   "cmd": [
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "--headless",
+    "--disable-gpu",
+    "--screenshot=${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/vis/02-关键事件时间线.png",
+    "--window-size=1600,900",
+    "--hide-scrollbars",
+    "file://${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/vis/02-关键事件时间线.svg"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "4b15842810e16a0e0a9d5cd06a57dbe4549ea0bf60441679bcca34bb4f94889d"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:vis:03",
+   "cmd": [
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "--headless",
+    "--disable-gpu",
+    "--screenshot=${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/vis/03-要件证据矩阵.png",
+    "--window-size=1600,900",
+    "--hide-scrollbars",
+    "file://${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/vis/03-要件证据矩阵.svg"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "cbb9aba154aa046e71b2a6a115ef6db82696528ada1a9502f0ed90a7298ad4c9"
+  },
+  {
+   "label": "financial-lease-direct-geo-case01:vis:04",
+   "cmd": [
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "--headless",
+    "--disable-gpu",
+    "--screenshot=${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/vis/04-阶段计划与风险.png",
+    "--window-size=1600,900",
+    "--hide-scrollbars",
+    "file://${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/suite_stage-k3irevls/stage-financial-lease--x18f0i57/vis/04-阶段计划与风险.svg"
+   ],
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "73e9e9a8bee4ff1fc706dd9f63884bed1e8664f86fce2b3152d45cf5ade2e57e"
+  },
+  {
+   "label": "suite:g9-green",
+   "cmd": [
+    "/usr/local/bin/python3",
+    "-B",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate/scaffold/tools/validate_candidate.py",
+    "--candidate-root",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/payload/machine-gate/scaffold",
+    "--adapter",
+    "financial-lease",
+    "--out",
+    "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28/evidence/g9-kij2wngj/o"
+   ],
+   "exit": 0,
+   "stdout_sha256": "6ac4f9848bce1668f91eb46d23b20fd79292f6f3fd8d1c1cf7a52e640afb2663",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ ],
+ "result": "VALID"
+}

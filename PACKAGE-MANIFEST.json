@@ -1,0 +1,98 @@
+{
+  "schema": "gaotao.six-package.package-manifest/v1",
+  "id": "financial-lease-direct",
+  "display_name": "融资租赁合同纠纷（直租）Skill开源包",
+  "kind": "child",
+  "version": "2026-07-28-desktop-delivery-r1",
+  "author": "李时瑀律师",
+  "copyright": "Copyright (C) 2026 李时瑀律师",
+  "license_spdx": "GPL-3.0-only",
+  "contract": {
+    "path": "${HOME}/Documents/Codex/2026-05-25/sublation-skill-hermes-agent-cron-hermes/artifacts/gaotao-six-package-desktop-delivery-20260728-codex/SIX-PACKAGE-DESKTOP-DELIVERY-CONTRACT.json",
+    "sha256": "beb58d9101884a44b525fb91878518a8aa3e3388c567153e91491a3e6599d4c6"
+  },
+  "source_ids": [
+    "financial-lease-direct-rc2-r2"
+  ],
+  "source_snapshots": [
+    {
+      "id": "financial-lease-direct-rc2-r2",
+      "path": "${HOME}/Desktop/实验/融资租赁合同纠纷（直租）免费开源版V1.1.0-rc.2-r2-VIS-2026-07-28",
+      "file_count": 389,
+      "simple_tree_sha256": "c00ffecfce1267e84606433f049a48e65ca439f54425400a603ea06f81c0546a",
+      "size_bound_tree_sha256": "3eb0b53f7c486233a7dd31f503ec878989455ceb261a88f373b219d5d6dfd2aa"
+    }
+  ],
+  "top_level_entities": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "AUTHOR.json",
+    "LICENSE-PROVENANCE.json",
+    "PACKAGE-MANIFEST.json",
+    "SHA256SUMS.txt",
+    "PACKAGE-RECEIPT.json"
+  ],
+  "layout": {
+    "payload": "payload/",
+    "evidence": "evidence/"
+  },
+  "nine_document_registry": [
+    "01-民事起诉状",
+    "02-证据目录",
+    "03-合同审查方案",
+    "04-材料缺失清单",
+    "05-代理词",
+    "06-法律意见书",
+    "07-诉讼案件办案方案工作底稿",
+    "08-质证预案",
+    "09-条件性正式质证意见生成门"
+  ],
+  "vis_contract": {
+    "default_enabled": false,
+    "only_input": [
+      "same-case-independent-frozen-07",
+      "A01-A09 exact anchor set"
+    ],
+    "views": [
+      "01-主体关系图",
+      "02-关键事件时间线",
+      "03-要件证据矩阵",
+      "04-阶段计划与风险"
+    ],
+    "formats": [
+      "SVG",
+      "PNG"
+    ],
+    "must_not_write_back_to_text_chain": true,
+    "fail_closed": [
+      "TEXT failed",
+      "frozen-07 missing",
+      "frozen-07 hash mismatch",
+      "cross-case input",
+      "A01-A09 mismatch",
+      "VIS disabled with artifacts"
+    ]
+  },
+  "geo": {
+    "activation": false,
+    "public_projection": false,
+    "release": false
+  },
+  "authorization_boundary": {
+    "local_only": false,
+    "desktop_packaging": true,
+    "installation": false,
+    "formal_promotion": false,
+    "upload_or_external_transfer": true,
+    "public_release": true,
+    "geo_activation_or_projection": false,
+    "court_submission": false
+  },
+  "github_publication": {
+    "repository": "Sven-Mirana/financial-lease-direct-litigation-zh",
+    "visibility": "public",
+    "authorized_at": "2026-07-29"
+  }
+}

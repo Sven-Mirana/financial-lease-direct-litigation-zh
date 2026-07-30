@@ -1,0 +1,176 @@
+{
+ "schema": "gaotao.t2.draft-provenance.v2",
+ "case_id": "CASE-01",
+ "variant": "financial-lease-direct-geo-case01",
+ "drafting_contract_sha256": "2c86910319fd03c5a0340e4de8c9b61514448ab8434df82a5b6de813b88ceeb1",
+ "nine_document_registry_sha256": "689cca2d4d5612de747e06cf38da553cf29af2607eb6d43ec0ad40127c1e1341",
+ "key_amounts": [
+  "149,983.69",
+  "172,833.69"
+ ],
+ "key_parties": [],
+ "court_docs_amount_docs": [
+  "01"
+ ],
+ "run_id": "financial-lease-direct-geo-case01",
+ "input_bundle_sha256": "024105ca8e7af10ebf8d8bb3c00ec9f2d8be68b5e3391bc5cd3ace4fe62e3ac5",
+ "drafter": {
+  "entity": "tools/canonical_run.py",
+  "sha256": "94a73ab84a6b557094f25c4812288b99e76901e4ea75d7ca7f50775112f7e5ed"
+ },
+ "documents": [
+  {
+   "document_id": "01",
+   "md_relpath": "01-民事起诉状.md",
+   "md_sha256": "3793c5cef7a63c5ef8b2393454a26cbf4052e8da80b9a294f60850efd16d1cbd",
+   "source_refs": [
+    {
+     "input_relpath": "CASE-01-CAND-131478A240.ssot.v1.5-l1-freeze.json",
+     "input_file_sha256": "8113a3ccd8706c563566e8e3255a7b24cadded97227fdfb0e349c21da86c7d04",
+     "locator": "底册字段抽取（当事人/金额/日期/管辖）",
+     "purpose": "现场起草字段源"
+    }
+   ],
+   "unresolved_items": [
+    "法条引用未注入待人工终签",
+    "余额以对账核定为准"
+   ]
+  },
+  {
+   "document_id": "02",
+   "md_relpath": "02-证据目录.md",
+   "md_sha256": "e55c117d539217291cc167db7bce36b06c7837f5998a29daf2847e4fa4b15ae9",
+   "source_refs": [
+    {
+     "input_relpath": "CASE-01-CAND-131478A240.ssot.v1.5-l1-freeze.json",
+     "input_file_sha256": "8113a3ccd8706c563566e8e3255a7b24cadded97227fdfb0e349c21da86c7d04",
+     "locator": "底册字段抽取（当事人/金额/日期/管辖）",
+     "purpose": "现场起草字段源"
+    }
+   ],
+   "unresolved_items": [
+    "法条引用未注入待人工终签",
+    "余额以对账核定为准"
+   ]
+  },
+  {
+   "document_id": "03",
+   "md_relpath": "03-合同审查方案.md",
+   "md_sha256": "cffbb6a67366be6359b4c6455aab95d31afaf15ec57282ae9fd819f78f66deef",
+   "source_refs": [
+    {
+     "input_relpath": "CASE-01-CAND-131478A240.ssot.v1.5-l1-freeze.json",
+     "input_file_sha256": "8113a3ccd8706c563566e8e3255a7b24cadded97227fdfb0e349c21da86c7d04",
+     "locator": "底册字段抽取（当事人/金额/日期/管辖）",
+     "purpose": "现场起草字段源"
+    }
+   ],
+   "unresolved_items": [
+    "法条引用未注入待人工终签",
+    "余额以对账核定为准"
+   ]
+  },
+  {
+   "document_id": "04",
+   "md_relpath": "04-材料缺失清单.md",
+   "md_sha256": "4cbca1ea59757b14eda56908fe9bac24f7bc2e343a311bf892fb264378e17980",
+   "source_refs": [
+    {
+     "input_relpath": "CASE-01-CAND-131478A240.ssot.v1.5-l1-freeze.json",
+     "input_file_sha256": "8113a3ccd8706c563566e8e3255a7b24cadded97227fdfb0e349c21da86c7d04",
+     "locator": "底册字段抽取（当事人/金额/日期/管辖）",
+     "purpose": "现场起草字段源"
+    }
+   ],
+   "unresolved_items": [
+    "法条引用未注入待人工终签",
+    "余额以对账核定为准"
+   ]
+  },
+  {
+   "document_id": "05",
+   "md_relpath": "05-代理词.md",
+   "md_sha256": "8cf322b5339e0b4fcbe5e599947fe35a53b3b315d9f09085446596dde830a7a4",
+   "source_refs": [
+    {
+     "input_relpath": "CASE-01-CAND-131478A240.ssot.v1.5-l1-freeze.json",
+     "input_file_sha256": "8113a3ccd8706c563566e8e3255a7b24cadded97227fdfb0e349c21da86c7d04",
+     "locator": "底册字段抽取（当事人/金额/日期/管辖）",
+     "purpose": "现场起草字段源"
+    }
+   ],
+   "unresolved_items": [
+    "法条引用未注入待人工终签",
+    "余额以对账核定为准"
+   ]
+  },
+  {
+   "document_id": "06",
+   "md_relpath": "06-法律意见书.md",
+   "md_sha256": "1225ddd18d6fad41197c73106cdc9a5b21d96387a72fe07f30952a87ee978dfe",
+   "source_refs": [
+    {
+     "input_relpath": "CASE-01-CAND-131478A240.ssot.v1.5-l1-freeze.json",
+     "input_file_sha256": "8113a3ccd8706c563566e8e3255a7b24cadded97227fdfb0e349c21da86c7d04",
+     "locator": "底册字段抽取（当事人/金额/日期/管辖）",
+     "purpose": "现场起草字段源"
+    }
+   ],
+   "unresolved_items": [
+    "法条引用未注入待人工终签",
+    "余额以对账核定为准"
+   ]
+  },
+  {
+   "document_id": "07",
+   "md_relpath": "07-诉讼案件办案方案工作底稿.md",
+   "md_sha256": "6fa915809e4d266da602911f5abd5db30c19f488936c18be84bf98ff69eb7a23",
+   "source_refs": [
+    {
+     "input_relpath": "CASE-01-CAND-131478A240.ssot.v1.5-l1-freeze.json",
+     "input_file_sha256": "8113a3ccd8706c563566e8e3255a7b24cadded97227fdfb0e349c21da86c7d04",
+     "locator": "底册字段抽取（当事人/金额/日期/管辖）",
+     "purpose": "现场起草字段源"
+    }
+   ],
+   "unresolved_items": [
+    "法条引用未注入待人工终签",
+    "余额以对账核定为准"
+   ]
+  },
+  {
+   "document_id": "08",
+   "md_relpath": "08-质证预案.md",
+   "md_sha256": "599d7d6a7a33ccf8bb5bc50996831e8ee944da5a233349ad599254457d3c6d58",
+   "source_refs": [
+    {
+     "input_relpath": "CASE-01-CAND-131478A240.ssot.v1.5-l1-freeze.json",
+     "input_file_sha256": "8113a3ccd8706c563566e8e3255a7b24cadded97227fdfb0e349c21da86c7d04",
+     "locator": "底册字段抽取（当事人/金额/日期/管辖）",
+     "purpose": "现场起草字段源"
+    }
+   ],
+   "unresolved_items": [
+    "法条引用未注入待人工终签",
+    "余额以对账核定为准"
+   ]
+  },
+  {
+   "document_id": "09",
+   "md_relpath": "09-条件性正式质证意见生成门.md",
+   "md_sha256": "3b08a826cb94a1ddf560096d46cc7a01120291d99ed7b77e89110c8bd0b1acbf",
+   "source_refs": [
+    {
+     "input_relpath": "CASE-01-CAND-131478A240.ssot.v1.5-l1-freeze.json",
+     "input_file_sha256": "8113a3ccd8706c563566e8e3255a7b24cadded97227fdfb0e349c21da86c7d04",
+     "locator": "底册字段抽取（当事人/金额/日期/管辖）",
+     "purpose": "现场起草字段源"
+    }
+   ],
+   "unresolved_items": [
+    "法条引用未注入待人工终签",
+    "余额以对账核定为准"
+   ]
+  }
+ ]
+}

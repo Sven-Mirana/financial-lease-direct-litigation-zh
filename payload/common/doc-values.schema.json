@@ -1,0 +1,48 @@
+{
+  "schema_id": "financial-lease-doc-values-v1.1",
+  "package_version": "1.0.1",
+  "purpose": "cross-document-ssot-consistency",
+  "required_top_level": [
+    "case_code",
+    "source_ssot_sha256",
+    "documents"
+  ],
+  "document_shape": {
+    "artifact_sha256": "full-lowercase-sha256",
+    "fields": {
+      "SSOT_FIELD_NAME": {
+        "whole_value": "直接值；仅在等于完整 SSOT.value 时使用",
+        "single_subfield": {
+          "ssot_path": "/relative/json/pointer",
+          "value": "文书观察值"
+        },
+        "multiple_subfields": {
+          "checks": [
+            {
+              "ssot_path": "/relative/json/pointer",
+              "value": "文书观察值"
+            }
+          ]
+        },
+        "pending": {
+          "value": null,
+          "mark": "待核"
+        }
+      }
+    }
+  },
+  "allowed_pending_markers": [
+    null,
+    "",
+    "待核实",
+    "待核",
+    "HOLD"
+  ],
+  "rules": [
+    "fields 必须按每份文书分别提取，不能只放全局 values",
+    "verified、single-source、not-applicable 字段必须与 SSOT.value 一致",
+    "SSOT.value 为对象或数组而文书只出现其中部分时，必须用相对 JSON Pointer 的 ssot_path 或 checks 逐项回指；禁止把结构化值压成无路径字符串",
+    "ocr-only、conflict、missing 字段不得写成确定值",
+    "artifact_sha256 必须在最终渲染或查看完成后计算"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_id": "financial-lease-benchmark-temporal-audit-v1.1",
+  "package_version": "1.0.1",
+  "purpose": "证明 retrospective-benchmark 输入集中的每个文件均经过起诉前时间截面复核",
+  "required_fields": [
+    "case_code",
+    "cutoff",
+    "cutoff_basis",
+    "input_manifest_sha256",
+    "files_reviewed",
+    "pre_cutoff_count",
+    "post_cutoff_count",
+    "uncertain_count",
+    "review_method",
+    "reviewer",
+    "reviewed_at",
+    "verdict"
+  ],
+  "verdicts": ["READY", "HOLD"],
+  "ready_rule": {
+    "files_reviewed_equals_input_file_count": true,
+    "pre_cutoff_count_equals_input_file_count": true,
+    "post_cutoff_count": 0,
+    "uncertain_count": 0,
+    "verdict": "READY"
+  },
+  "privacy": {
+    "absolute_paths_retained": false,
+    "file_names_retained": false,
+    "file_bodies_retained": false,
+    "client_facts_retained": false
+  }
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "gaotao.six-package.package-receipt/v2-two-layer",
+ "package_id": "financial-lease-direct",
+ "contract": {
+  "path": "${HOME}/Documents/Codex/2026-05-25/sublation-skill-hermes-agent-cron-hermes/artifacts/gaotao-six-package-desktop-delivery-20260728-codex/SIX-PACKAGE-DESKTOP-DELIVERY-CONTRACT.json",
+  "sha256": "beb58d9101884a44b525fb91878518a8aa3e3388c567153e91491a3e6599d4c6"
+ },
+ "root_authorization": [
+  "1785256236821-user（六包桌面打包）",
+  "1785285776260-user（批准C复制镜像，仅限本机r1续建复核）"
+ ],
+ "mirror_restore_receipt": {
+  "path": "${HOME}/Documents/Codex/2026-05-25/sublation-skill-hermes-agent-cron-hermes/artifacts/gaotao-six-package-desktop-delivery-20260728-codex/ROOT-C-MIRROR-RESTORE-RECEIPT.json",
+  "sha256": "1005e1a08dd823d04d37b42c7b0944075552a5d08d18266886bba1acab9e38dd"
+ },
+ "builder": "claude-code",
+ "source_snapshots": [
+  {
+   "id": "financial-lease-direct-rc2-r2",
+   "path": "${HOME}/Desktop/实验/融资租赁合同纠纷（直租）免费开源版V1.1.0-rc.2-r2-VIS-2026-07-28",
+   "file_count": 389,
+   "simple_tree_sha256": "c00ffecfce1267e84606433f049a48e65ca439f54425400a603ea06f81c0546a",
+   "size_bound_tree_sha256": "3eb0b53f7c486233a7dd31f503ec878989455ceb261a88f373b219d5d6dfd2aa"
+  }
+ ],
+ "payload_dirs": {
+  "payload": {
+   "simple_tree": "c00ffecfce1267e84606433f049a48e65ca439f54425400a603ea06f81c0546a",
+   "size_bound_tree": "3eb0b53f7c486233a7dd31f503ec878989455ceb261a88f373b219d5d6dfd2aa",
+   "files": 389,
+   "byte_identical_to_snapshot": true
+  }
+ },
+ "evidence": {
+  "as_run_sha256": "66d1b271fb443d679586f86f8a340ddee8fcbc587d2d2077b2e06d3b2ab7c311",
+  "as_run_result": "VALID",
+  "as_run_candidate_tree": "a71817dac5507dda18724a6f55157c1b6a577fe870ca284ee3c1f83f50cb491b",
+  "negatives_count": 10,
+  "negatives_all_exit3_and_invariant": true,
+  "desensitize_scan_receipt_sha256": "f11b9a4db50171c3e0826fdcb86c7739adb1b963bf13ab6aecced8d90f544651"
+ },
+ "detached_receipt": {
+  "path": "${HOME}/Desktop/融资租赁合同纠纷（直租）Skill开源包-GPL-3.0-2026-07-28.zip.verification.json",
+  "schema": "gaotao.six-package.detached-receipt/v2-two-layer",
+  "binds": [
+   "本收据sha256",
+   "最终root双树",
+   "SHA256SUMS哈希",
+   "ZIP双构建/新鲜解包",
+   "授权边界"
+  ]
+ },
+ "boundary": "本地桌面交付；不含安装/晋升/上传外发/公开发布/GEO激活投影发布/法院提交",
+ "content_tree": {
+  "algorithm": "simple(relpath+NUL+sha256+LF, 排除PACKAGE-RECEIPT.json与SHA256SUMS.txt)",
+  "sha256": "44bc728afb3c03028e3ce8fa8b39c06a9290f79063cd412fa8d69bc6a7870886",
+  "files": 462
+ }
+}

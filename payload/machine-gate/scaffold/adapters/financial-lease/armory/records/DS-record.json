@@ -1,0 +1,11 @@
+{
+ "validator": {
+  "sha256": "494fdcac9d31817a87a6fd67a240189815ccbda5b5ace45f35e01e32741ee7d2"
+ },
+ "sigs_sha256": "a97b1d6e88b9e0bf2e91bd417fb710fb029a155c73fdc43c6771492b6632603d",
+ "red_fixture_tree": "51d8cc22de3b4a294279f71f6af2d8180bddd339fff05273e3aec437f82c84cb",
+ "green_fixture_tree": "5c87769db0e69f151c28eb4a122ae8df9ad25f998a282598218e647c6c008a73",
+ "red_exit": 3,
+ "green_exit": 0,
+ "signature_registry_sha256": "a97b1d6e88b9e0bf2e91bd417fb710fb029a155c73fdc43c6771492b6632603d"
+}
